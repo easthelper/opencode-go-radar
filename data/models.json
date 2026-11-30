@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -442,7 +442,7 @@
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://docs.z.ai/guides/llm/glm-5.2"
       ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Re-listed 2026-11-21 KST: the official Go limits/pricing table (32 rows) and the Go docs privacy table list this model again at 792 (Go) / 2,370 (Go Plus) estimated requests per 5 hours and $60 / $180 monthly usage, and the Console pricing table prices it at $1.40 input / $4.40 output / $0.26 cached read, but the live Go models endpoint returns 31 models without it and the official OpenCode models dataset still marks opencode-go/glm-5.2 as deprecated, so current Go serving is unconfirmed. Updated 2026-11-22 KST: the Go docs privacy table no longer lists GLM-5.2 (it now covers the 31 models also served by the live Go endpoint), so the only remaining official Go trace of this model is the landing page limits/pricing table (32 rows, 792 Go estimated requests per 5 hours, $60 Go monthly usage). Because that price/limits table is a current official Go page that states the model is offered, the row stays active with the documented-versus-served gap recorded rather than resolved.",
+      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Re-listed 2026-11-21 KST: the official Go limits/pricing table (32 rows) and the Go docs privacy table list this model again at 792 (Go) / 2,370 (Go Plus) estimated requests per 5 hours and $60 / $180 monthly usage, and the Console pricing table prices it at $1.40 input / $4.40 output / $0.26 cached read, but the live Go models endpoint returns 31 models without it and the official OpenCode models dataset still marks opencode-go/glm-5.2 as deprecated, so current Go serving is unconfirmed. Updated 2026-11-22 KST: the Go docs privacy table no longer lists GLM-5.2 (it now covers the 31 models also served by the live Go endpoint), so the only remaining official Go trace of this model is the landing page limits/pricing table (32 rows, 792 Go estimated requests per 5 hours, $60 Go monthly usage). Because that price/limits table is a current official Go page that states the model is offered, the row stays active with the documented-versus-served gap recorded rather than resolved. 2026-12-01 KST: still absent from the live Go models endpoint while the Go landing limits table keeps publishing it.",
       "capability_source": "https://docs.z.ai/guides/llm/glm-5.2",
       "price_tiers": [
         {
@@ -596,7 +596,7 @@
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://huggingface.co/moonshotai/Kimi-K2.7-Code"
       ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified.",
+      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. 2026-12-01 KST: the live Go models endpoint no longer returns kimi-k2.7-code even though the Go landing limits table and the Go docs privacy table still publish it; the row stays on the documented list with the served-versus-documented gap recorded rather than resolved.",
       "capability_source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
       "price_tiers": [
         {
@@ -1593,9 +1593,9 @@
       "model": "Gemini 4 Argon",
       "developer": "Google",
       "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 2,
-      "output_price": 10,
-      "cached_input": 0.1,
+      "input_price": 4,
+      "output_price": 20,
+      "cached_input": 0.2,
       "context": "1,048,576 unified input/output (base Gemini 4 Argon)",
       "reasoning": true,
       "benchmark": "N/A",
@@ -1608,7 +1608,7 @@
       "value_grade": "N/A",
       "privacy_risk": "High",
       "positioning": [],
-      "notes": "2026-11-23 KST: the official Go privacy table states up to 55 days retention for Gemini 4 Argon (Google abuse monitoring, per Google's Gemini API Terms); the previous 0-day entry did not match the current table and is corrected. Training not used. Upstream routing, hosting region and cross-border transfer remain unverified. Context/reasoning are base-model specifications; Go limits and effort exposure remain unverified. Token prices are 50% off through 2026-11-30; the official source does not specify an expiry time zone. Base prices are retained separately. Privacy filters do not establish processing region or authorize sensitive-code use.",
+      "notes": "2026-11-23 KST: the official Go privacy table states up to 55 days retention for Gemini 4 Argon (Google abuse monitoring, per Google's Gemini API Terms); the previous 0-day entry did not match the current table and is corrected. Training not used. Upstream routing, hosting region and cross-border transfer remain unverified. Context/reasoning are base-model specifications; Go limits and effort exposure remain unverified. Privacy filters do not establish processing region or authorize sensitive-code use. 2026-12-01 KST: the 50% token-price discount ended 2026-11-30. The live Go models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens), so the discounted tier is replaced by the full price and the separate base_prices block is retired. The Go landing table still shows 566 estimated requests per 5 hours against a $30 monthly limit, a figure published at the discounted price; the two official pages disagree, so the published estimate is left as-is and flagged instead of re-derived.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon"
@@ -1617,15 +1617,15 @@
       "capability_source": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
       "price_tiers": [
         {
-          "label": "Gemini 4 Argon (50% off through 2026-11-30)",
-          "input_price": 2,
-          "output_price": 10,
-          "cached_input": 0.1,
+          "label": "Gemini 4 Argon",
+          "input_price": 4,
+          "output_price": 20,
+          "cached_input": 0.2,
           "cached_write": null
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-01",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
@@ -1633,21 +1633,19 @@
         "checked_at": "2026-10-24"
       },
       "model_id": "gemini-4-argon",
-      "selection_id": "opencode-go/gemini-4-argon",
-      "base_prices": {
-        "input_price": 4,
-        "output_price": 20,
-        "cached_input": 0.2
-      }
+      "selection_id": "opencode-go/gemini-4-argon"
     },
     {
-      "model": "Step 5 Preview",
+      "model": "Step 5",
+      "model_id": "step-5",
+      "selection_id": "opencode-go/step-5",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "developer": "StepFun",
       "provider": "Unknown (Go upstream routing undisclosed)",
       "input_price": 1,
       "output_price": 2.7,
       "cached_input": 0.1,
-      "context": "Up to 1M (native model)",
+      "context": "1,000,000 (live Go endpoint; max output 65,536)",
       "reasoning": true,
       "benchmark": "N/A",
       "training": "No Training",
@@ -1659,60 +1657,32 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified.",
+      "notes": "2026-12-01 KST: Step 5 replaces Step 5 Preview in Go. The Go docs privacy table, the Go landing limits/pricing table (badged New) and the live Go models endpoint (step-5, release 2026-11-30) all publish 'Step 5', while 'Step 5 Preview' is gone from all three, so the row is re-identified rather than kept as a second model. Token prices (1.00 input / 2.70 output / 0.10 cached read per 1M), the $15 Go monthly limit and the 426 estimated requests per 5 hours are unchanged from the Preview row. Artificial Analysis evaluates the retail Step 5 separately (released 2026-11-30) but publishes no Terminal-Bench 4.0 result for it, so the earlier Step 5 Preview score is not carried over; AA now marks Terminal-Bench 4.0 as legacy in favour of 4.1. Upstream routing, hosting region and cross-border transfer are not established. Retention 0 days and no training per the Go privacy table.",
       "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://platform.stepfun.com/blog/inside-step-5-preview",
-        "https://platform.stepfun.com/cookbook/step-5-reasoning"
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/go",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://artificialanalysis.ai/models/step-5"
       ],
-      "reasoning_effort": "low, medium, high; native API",
-      "capability_source": "https://platform.stepfun.com/blog/inside-step-5-preview",
+      "reasoning_effort": "Native API: low, medium, high; the Go endpoint publishes no effort list",
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
       "price_tiers": [
         {
-          "label": "Step 5 Preview",
+          "label": "Step 5",
           "input_price": 1,
           "output_price": 2.7,
           "cached_input": 0.1,
           "cached_write": null
         }
       ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-10-18",
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-01",
       "cached_write": null,
       "coding_evaluation": {
-        "model": "Step 5 Preview",
-        "evaluated_model": "Step 5 Preview",
-        "model_slug": "step-5",
-        "model_source": "https://artificialanalysis.ai/models/step-5",
-        "benchmark": "Terminal-Bench 4.0",
-        "benchmark_version": "4.0",
-        "score": 33.333333,
-        "unit": "percent",
-        "scoring": "pass@1 averaged over 3 repeats",
-        "tasks": 66,
-        "repeats": 3,
-        "scaffold": "mini-swe-agent",
-        "scaffold_version": null,
-        "effort": null,
-        "effort_note": "AA row effort not separately labeled",
+        "status": "unavailable",
+        "reason": "AA는 2026-11-30 공개된 Step 5(정식판)의 모델 페이지는 있으나 Terminal-Bench 4.0 결과를 게시하지 않았습니다. 이전 Step 5 Preview 점수는 다른 checkpoint이므로 복사하지 않으며, 미평가이지 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
         "source": "https://artificialanalysis.ai/models/step-5",
-        "methodology_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#terminal-bench-4-0",
-        "benchmark_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "publisher": "Artificial Analysis",
-        "evidence_type": "independent",
-        "comparison_group": "aa-terminalbench-4.0-mini-swe-66x3",
-        "checked_at": "2026-10-19",
-        "evaluated_at": null,
-        "go_endpoint_tested": false,
-        "go_mapping": "same named base model; Go checkpoint, effort parity and routing unverified",
-        "note": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음.",
-        "status": "matched",
-        "cohort": "aa-terminalbench-4.0-mini-swe",
-        "score_pct": 33.333333,
-        "evaluator": "Artificial Analysis",
-        "harness": "mini-swe-agent",
-        "metric": "pass@1 averaged over 3 repeats",
-        "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음."
+        "checked_at": "2026-12-01"
       }
     },
     {
@@ -1756,55 +1726,6 @@
         "checked_at": "2026-10-21"
       },
       "benchmark_source": "https://artificialanalysis.ai/models/reflection-beam"
-    },
-    {
-      "model": "HungerG Free",
-      "model_id": "hungerg-free",
-      "selection_id": "opencode-go/hungerg-free",
-      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
-      "developer": "Unknown (stealth model; developer not disclosed)",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0,
-      "output_price": 0,
-      "cached_input": 0,
-      "context": "1,048,576 (live Go endpoint; max output 65,536)",
-      "reasoning": true,
-      "benchmark": "N/A",
-      "training": "No Training",
-      "retention": "Not published (no row in the Go privacy table; live Go endpoint reports ZDR)",
-      "chinese_model": null,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "Medium",
-      "positioning": [
-        "무료"
-      ],
-      "notes": "Added 2026-11-25 KST: the Go landing page (New badge, banner 'HungerG is now available in Go', Unlimited monthly limit and unlimited estimated requests), the Go docs privacy section ('HungerG Free: Free for a limited time. No data training.') and the live Go models endpoint (hungerg-free, release 2026-11-24) all list this model, so it is an active Go offering rather than a served-only ID. Free input, output and cached read; the unlimited monthly limit and request estimates apply only for the limited-time promotion, whose end date is not published. The official Go privacy table carries no retention row for HungerG Free, so retention stays unpublished; the live endpoint reports zdr true and training false. Unlike Beam Free the landing page adds no limited-regions badge, and the docs name no regional restriction. Live Go endpoint metadata: stealth reasoning model, tools supported, text/image/video input, context 1,048,576, output 65,536, open_weights false. No independent Terminal-Bench 4.0 evaluation exists for this stealth model, so the row is excluded from Coding/Value instead of being scored low.",
-      "sources": [
-        "https://opencode.ai/docs/go/",
-        "https://opencode.ai/go",
-        "https://opencode.ai/inference/go/v1/models"
-      ],
-      "capability_source": "https://opencode.ai/inference/go/v1/models",
-      "price_tiers": [
-        {
-          "label": "HungerG Free",
-          "input_price": 0,
-          "output_price": 0,
-          "cached_input": 0,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-11-25",
-      "cached_write": null,
-      "coding_evaluation": {
-        "status": "unavailable",
-        "reason": "2026-11-24 공개된 stealth 무료 모델로 개발사·원모델 checkpoint가 공개되지 않아 독립 Terminal-Bench 4.0 평가가 없습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
-        "checked_at": "2026-11-25"
-      }
     },
     {
       "model": "Iceman Contributor Free",
@@ -2001,15 +1922,15 @@
       }
     },
     {
-      "model": "Hy4 flash Free",
-      "model_id": "hy4-flash-free",
-      "selection_id": "opencode-go/hy4-flash-free",
+      "model": "Hy4 flash",
+      "model_id": "hy4-flash",
+      "selection_id": "opencode-go/hy4-flash",
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
       "developer": "Tencent",
       "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0,
-      "output_price": 0,
-      "cached_input": 0,
+      "input_price": 0.07,
+      "output_price": 0.281,
+      "cached_input": 0.003,
       "context": "1,048,576 (live Go endpoint; max output 65,536)",
       "reasoning": true,
       "benchmark": "N/A",
@@ -2022,10 +1943,9 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [
-        "가성비 우선",
-        "무료"
+        "가성비 우선"
       ],
-      "notes": "Added 2026-11-17 KST: the official Go model list, the Go/Go Plus/Go Teams price tables, the estimated-request table, the endpoint table, the privacy table, the Go landing page (badged New) and the live Go models endpoint all list hy4-flash-free (tencent/hy4-flash, release 2026-11-16). Free input, output and cached read; monthly limit Unlimited and estimated requests Unlimited; free only for a limited time with no published end date. Privacy table: training not used, retention 0 days. Live Go endpoint metadata: multimodal reasoning model, text and image input, context 1,048,576, input 983,040, output 65,536, reasoning effort none/high, open_weights false. The same ID is also listed on the official Console endpoint and pricing tables as a free offering (recorded separately as a Console row; Go quota and Console terms are not merged). Upstream routing, hosting region and cross-border transfer are not established. No Terminal-Bench 4.0 evaluation exists for this model, so the row is excluded from Coding/Value rather than scored low.",
+      "notes": "2026-12-01 KST: Hy4 flash is no longer free on Go. The live Go models endpoint now serves hy4-flash (not hy4-flash-free) at 0.07 input / 0.281 output / 0.003 cached read per 1M tokens with monthly_usage 100 (Go) / 200 (Go Plus) / 105 (Go Teams), and the Go landing limits table publishes the same row at 60,700 (Go) / 121,000 (Go Plus) estimated requests per 5 hours with a $100 (Go) / $200 (Go Plus) monthly limit instead of Unlimited. The Go docs privacy table lists 'Hy4 flash' with no training and 0 days retention and no longer carries the limited-time free note. The Console free offering hy4-flash-free is a separate catalog entry and is unchanged; Go quota and Console terms are not merged. Native metadata: text and image input, context 1,048,576, output 65,536, reasoning effort none/high, open_weights true. Upstream routing, hosting region and cross-border transfer are not established. No independent Terminal-Bench 4.0 evaluation exists for this model (the AA model page returns 404), so the row is excluded from Coding/Value rather than scored low.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
@@ -2034,15 +1954,15 @@
       "capability_source": "https://opencode.ai/inference/go/v1/models",
       "price_tiers": [
         {
-          "label": "Hy4 flash Free",
-          "input_price": 0,
-          "output_price": 0,
-          "cached_input": 0,
+          "label": "Hy4 flash",
+          "input_price": 0.07,
+          "output_price": 0.281,
+          "cached_input": 0.003,
           "cached_write": null
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-11-17",
+      "checked_at": "2026-12-01",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",

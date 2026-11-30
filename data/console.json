@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "schema_version": 1,
   "scope": "Official OpenCode Console (Zen) endpoint/pricing catalog only; arbitrary third-party provider catalogs excluded.",
   "sources": [
@@ -1533,9 +1533,9 @@
       "endpoint": "https://opencode.ai/inference/google/v1beta/models/gemini-4-argon",
       "developer": "Google",
       "provider": "Undisclosed",
-      "input_price": 2,
-      "output_price": 10,
-      "cached_input": 0.1,
+      "input_price": 4,
+      "output_price": 20,
+      "cached_input": 0.2,
       "cached_write": null,
       "context": "Unknown",
       "reasoning": null,
@@ -1549,25 +1549,18 @@
       "privacy_risk": "Medium",
       "positioning": [],
       "source": "https://opencode.ai/v2/docs/console/models/",
-      "checked_at": "2026-11-19",
-      "notes": "Console offering; Go subscription limits and Go routing/privacy claims do not apply. Context, reasoning and benchmarks are not inferred from other offerings.",
+      "checked_at": "2026-12-01",
+      "notes": "Console offering; Go subscription limits and Go routing/privacy claims do not apply. Context, reasoning and benchmarks are not inferred from other offerings. 2026-12-01 KST: the 50% discount ended 2026-11-30. The live Console models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens) with no multiplier, matching the base prices previously kept separately, so the discount is replaced by the full price and the base_prices block is retired. The official pricing table still prints the (50% off) label and its 2026-11-30 end note; the expiry statement and the served price agree, so the current price is recorded as full.",
       "limits": "Pay-as-you-go credits; workspace/member budgets are configurable, not included Go quota.",
-      "promotion": "50% off",
-      "promotion_end": "2026-11-30",
       "price_tiers": [
         {
-          "label": "Gemini 4 Argon (50% off)",
-          "input_price": 2,
-          "output_price": 10,
-          "cached_input": 0.1,
+          "label": "Gemini 4 Argon",
+          "input_price": 4,
+          "output_price": 20,
+          "cached_input": 0.2,
           "cached_write": null
         }
-      ],
-      "base_prices": {
-        "input_price": 4,
-        "output_price": 20,
-        "cached_input": 0.2
-      }
+      ]
     },
     {
       "offering_id": "console:gemini-3.8-flash",
@@ -3268,9 +3261,9 @@
       "endpoint": "https://opencode.ai/inference/google/v1beta/models/gemini-4-carbon",
       "developer": "Google",
       "provider": "Undisclosed",
-      "input_price": 2,
-      "output_price": 10,
-      "cached_input": 0.1,
+      "input_price": 4,
+      "output_price": 20,
+      "cached_input": 0.2,
       "cached_write": null,
       "context": "1,048,576 (public models endpoint; max output 65,536)",
       "reasoning": true,
@@ -3284,22 +3277,15 @@
       "privacy_risk": "Medium",
       "positioning": [],
       "source": "https://opencode.ai/v2/docs/console/models/",
-      "checked_at": "2026-11-19",
-      "notes": "Added 2026-11-12 KST: the official Console endpoint table, pricing table, discount note and the live Console models endpoint all list gemini-4-carbon. The stored price is the current 50% discount of $2.00 input / $10.00 output / $0.10 cached read per 1M tokens; the undiscounted $4.00 / $20.00 / $0.20 is kept in base_prices. The official note gives a 2026-11-30 end date and the live endpoint reports a 2x multiplier from 2026-12-01, which agrees. Gemini is not among the named training exceptions, so the Console-wide no-training and US/EU hosting statements apply; the Console privacy section also states that Google API requests are retained up to 55 days for abuse monitoring (noted 2026-11-19), so zero retention is not claimed. The exact upstream and processing region are undisclosed. Native metadata: reasoning model (effort low, medium, high), text/image/video/audio/PDF input, context 1,048,576, max output 65,536, release 2026-11-10, open weights false. No independent coding benchmark for this checkpoint is verified, so it is excluded from Coding/Value rather than scored low.",
+      "checked_at": "2026-12-01",
+      "notes": "Added 2026-11-12 KST: the official Console endpoint table, pricing table, discount note and the live Console models endpoint all list gemini-4-carbon. The stored price is the current 50% discount of $2.00 input / $10.00 output / $0.10 cached read per 1M tokens; the undiscounted $4.00 / $20.00 / $0.20 is kept in base_prices. The official note gives a 2026-11-30 end date and the live endpoint reports a 2x multiplier from 2026-12-01, which agrees. Gemini is not among the named training exceptions, so the Console-wide no-training and US/EU hosting statements apply; the Console privacy section also states that Google API requests are retained up to 55 days for abuse monitoring (noted 2026-11-19), so zero retention is not claimed. The exact upstream and processing region are undisclosed. Native metadata: reasoning model (effort low, medium, high), text/image/video/audio/PDF input, context 1,048,576, max output 65,536, release 2026-11-10, open weights false. No independent coding benchmark for this checkpoint is verified, so it is excluded from Coding/Value rather than scored low. 2026-12-01 KST: the 50% discount ended 2026-11-30. The live Console models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens) with no multiplier, matching the base prices previously kept separately, so the discount is replaced by the full price and the base_prices block is retired. The official pricing table still prints the (50% off) label and its 2026-11-30 end note; the expiry statement and the served price agree, so the current price is recorded as full.",
       "limits": "Pay-as-you-go credits; workspace/member budgets are configurable, not included Go quota.",
-      "promotion": "50% off",
-      "promotion_end": "2026-11-30",
-      "base_prices": {
-        "input_price": 4,
-        "output_price": 20,
-        "cached_input": 0.2
-      },
       "price_tiers": [
         {
-          "label": "Gemini 4 Carbon (50% off)",
-          "input_price": 2,
-          "output_price": 10,
-          "cached_input": 0.1,
+          "label": "Gemini 4 Carbon",
+          "input_price": 4,
+          "output_price": 20,
+          "cached_input": 0.2,
           "cached_write": null
         }
       ],

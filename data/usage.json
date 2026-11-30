@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "subscription_usd_per_month": 10,
   "limit_policy": {
     "five_hour_fraction": 0.2,
@@ -166,11 +166,12 @@
       "requests_week": 9620,
       "requests_month": 19230
     },
-    "Step 5 Preview": {
+    "Step 5": {
       "monthly_usage_usd": 15,
       "requests_5h": 426,
       "requests_week": 1065,
-      "requests_month": 2130
+      "requests_month": 2130,
+      "notes": "2026-12-01 KST: the Go limits/pricing table, the Go docs privacy table and the live Go models endpoint now publish 'Step 5' (release 2026-11-30) and no longer list 'Step 5 Preview', so the row is renamed. The $15 Go monthly limit, the 15 / 60 Go Teams usage and the 426 (Go) / 1,700 (Go Plus) estimated requests per 5 hours are unchanged; weekly and monthly counts keep the documented 20/50/100 window split."
     },
     "Beam Free": {
       "monthly_usage_usd": null,
@@ -216,29 +217,14 @@
       "requests_5h": 566,
       "requests_week": 1415,
       "requests_month": 2830,
-      "promotion": "50% token-price discount through 2026-11-30",
-      "promotion_end": "2026-11-30",
-      "notes": "Monthly limit remains $30. The current official Go table publishes a single 5-hour estimate of 566 requests at the 50%-off token price in effect through 2026-11-30; weekly and monthly counts use the documented 20/50/100 window split. The earlier 220 base / 440 promotional pair came from a superseded tabulation and is not carried forward. Recheck prices and estimates at expiry; the source does not specify an expiry time zone."
+      "notes": "2026-12-01 KST: the 50% token-price discount ended 2026-11-30 and the live Go models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens), so the promotion fields are removed rather than kept as history. The monthly limit stays at $30. The Go landing table still publishes 566 estimated requests per 5 hours, a figure tabulated at the discounted price; the two official pages disagree, so the published estimate is recorded as-is and flagged instead of re-derived. Weekly and monthly counts use the documented 20/50/100 window split."
     },
-    "Hy4 flash Free": {
-      "monthly_usage_usd": null,
-      "requests_5h": null,
-      "requests_week": null,
-      "requests_month": null,
-      "unlimited": true,
-      "promotion": "Free for a limited time",
-      "promotion_end": null,
-      "notes": "Official Go, Go Plus and Go Teams tables publish Free token prices, Unlimited monthly usage and Unlimited estimated requests for this row, so the dollar and request fields stay null rather than being derived. Free access continues only for the limited-time promotion; the end date is not published. Added 2026-11-17 KST together with the model row (release 2026-11-16). The separate Console free offering of the same ID is recorded in console.json and carries no published request limit; Console terms are not merged here."
-    },
-    "HungerG Free": {
-      "monthly_usage_usd": null,
-      "requests_5h": null,
-      "requests_week": null,
-      "requests_month": null,
-      "unlimited": true,
-      "promotion": "Free for a limited time",
-      "promotion_end": null,
-      "notes": "The Go landing page publishes Unlimited monthly usage and unlimited estimated requests for this row, and the live Go endpoint returns monthly_usage null, so the dollar and request fields stay null instead of being derived. Free access continues only for the limited-time promotion; the end date is not published. Added 2026-11-25 KST together with the model row (release 2026-11-24). The Go docs state no data training for HungerG Free but publish no retention row for it, and the live endpoint reports ZDR; Go quota windows (5h 20% / week 50% / month 100%) are otherwise unchanged."
+    "Hy4 flash": {
+      "monthly_usage_usd": 100,
+      "requests_5h": 60700,
+      "requests_week": 151750,
+      "requests_month": 303500,
+      "notes": "2026-12-01 KST: Hy4 flash moved from a limited-time free offering to a paid Go model. The Go landing limits table publishes 60,700 (Go) / 121,000 (Go Plus) estimated requests per 5 hours and $100 (Go) / $200 (Go Plus) monthly usage, and the live Go models endpoint returns hy4-flash with monthly_usage 100 (Go) / 200 (Go Plus) / 105 (Go Teams), so the unlimited flag and the free promotion are removed. Weekly and monthly counts use the documented 20/50/100 window split. The Console free offering hy4-flash-free is separate and unchanged; Console terms are not merged into this row."
     },
     "LongCat 2.5": {
       "monthly_usage_usd": 60,
