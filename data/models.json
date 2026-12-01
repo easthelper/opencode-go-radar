@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -418,82 +418,6 @@
       }
     },
     {
-      "model": "GLM-5.2",
-      "developer": "Z.ai",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 1.4,
-      "output_price": 4.4,
-      "cached_input": 0.26,
-      "context": "1M",
-      "reasoning": true,
-      "benchmark": "Terminal-Bench 2.1 81.0 / SWE-bench Pro 62.1 (Z.ai-reported)",
-      "training": "No Training",
-      "retention": "0 days",
-      "chinese_model": true,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "Medium",
-      "positioning": [
-        "균형형"
-      ],
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://docs.z.ai/guides/llm/glm-5.2"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Re-listed 2026-11-21 KST: the official Go limits/pricing table (32 rows) and the Go docs privacy table list this model again at 792 (Go) / 2,370 (Go Plus) estimated requests per 5 hours and $60 / $180 monthly usage, and the Console pricing table prices it at $1.40 input / $4.40 output / $0.26 cached read, but the live Go models endpoint returns 31 models without it and the official OpenCode models dataset still marks opencode-go/glm-5.2 as deprecated, so current Go serving is unconfirmed. Updated 2026-11-22 KST: the Go docs privacy table no longer lists GLM-5.2 (it now covers the 31 models also served by the live Go endpoint), so the only remaining official Go trace of this model is the landing page limits/pricing table (32 rows, 792 Go estimated requests per 5 hours, $60 Go monthly usage). Because that price/limits table is a current official Go page that states the model is offered, the row stays active with the documented-versus-served gap recorded rather than resolved. 2026-12-01 KST: still absent from the live Go models endpoint while the Go landing limits table keeps publishing it.",
-      "capability_source": "https://docs.z.ai/guides/llm/glm-5.2",
-      "price_tiers": [
-        {
-          "label": "GLM-5.2",
-          "input_price": 1.4,
-          "output_price": 4.4,
-          "cached_input": 0.26,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-11-22",
-      "cached_write": null,
-      "coding_evaluation": {
-        "model": "GLM-5.2",
-        "evaluated_model": "GLM-5.2 (Max)",
-        "model_slug": "glm-5-2",
-        "model_source": "https://artificialanalysis.ai/models/glm-5-2",
-        "benchmark": "Terminal-Bench 4.0",
-        "benchmark_version": "4.0",
-        "score": 1.010101,
-        "unit": "percent",
-        "scoring": "pass@1 averaged over 3 repeats",
-        "tasks": 66,
-        "repeats": 3,
-        "scaffold": "mini-swe-agent",
-        "scaffold_version": null,
-        "effort": "max",
-        "effort_note": null,
-        "source": "https://artificialanalysis.ai/models/glm-5-2",
-        "methodology_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#terminal-bench-4-0",
-        "benchmark_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "publisher": "Artificial Analysis",
-        "evidence_type": "independent",
-        "comparison_group": "aa-terminalbench-4.0-mini-swe-66x3",
-        "checked_at": "2026-10-19",
-        "evaluated_at": null,
-        "go_endpoint_tested": false,
-        "go_mapping": "same named base model; Go checkpoint, effort parity and routing unverified",
-        "note": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음. AA deprecated 표시는 AA 평가상태이며 Go 제공종료를 뜻하지 않음.",
-        "aa_deprecated": true,
-        "status": "matched",
-        "cohort": "aa-terminalbench-4.0-mini-swe",
-        "score_pct": 1.010101,
-        "evaluator": "Artificial Analysis",
-        "harness": "mini-swe-agent",
-        "metric": "pass@1 averaged over 3 repeats",
-        "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음. AA deprecated 표시는 AA 평가상태이며 Go 제공종료를 뜻하지 않음."
-      }
-    },
-    {
       "model": "Kimi K3",
       "developer": "Moonshot AI",
       "provider": "Unknown (Go upstream routing undisclosed)",
@@ -565,81 +489,6 @@
         "status": "matched",
         "cohort": "aa-terminalbench-4.0-mini-swe",
         "score_pct": 12.626263,
-        "evaluator": "Artificial Analysis",
-        "harness": "mini-swe-agent",
-        "metric": "pass@1 averaged over 3 repeats",
-        "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음."
-      }
-    },
-    {
-      "model": "Kimi K2.7 Code",
-      "developer": "Moonshot AI",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0.95,
-      "output_price": 4,
-      "cached_input": 0.19,
-      "context": "262,144 (256K)",
-      "reasoning": true,
-      "benchmark": "Kimi Code Bench v2 62.0 / Program Bench 53.6 (Moonshot-reported, Kimi Code CLI, thinking enabled)",
-      "training": "No Training",
-      "retention": "0 days",
-      "chinese_model": true,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "Medium",
-      "positioning": [
-        "균형형"
-      ],
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://huggingface.co/moonshotai/Kimi-K2.7-Code"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. 2026-12-01 KST: the live Go models endpoint no longer returns kimi-k2.7-code even though the Go landing limits table and the Go docs privacy table still publish it; the row stays on the documented list with the served-versus-documented gap recorded rather than resolved.",
-      "capability_source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
-      "price_tiers": [
-        {
-          "label": "Kimi K2.7 Code",
-          "input_price": 0.95,
-          "output_price": 4,
-          "cached_input": 0.19,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-10-18",
-      "cached_write": null,
-      "coding_evaluation": {
-        "model": "Kimi K2.7 Code",
-        "evaluated_model": "Kimi K2.7 Code",
-        "model_slug": "kimi-k2-7-code",
-        "model_source": "https://artificialanalysis.ai/models/kimi-k2-7-code",
-        "benchmark": "Terminal-Bench 4.0",
-        "benchmark_version": "4.0",
-        "score": 1.010101,
-        "unit": "percent",
-        "scoring": "pass@1 averaged over 3 repeats",
-        "tasks": 66,
-        "repeats": 3,
-        "scaffold": "mini-swe-agent",
-        "scaffold_version": null,
-        "effort": null,
-        "effort_note": "AA row effort not separately labeled",
-        "source": "https://artificialanalysis.ai/models/kimi-k2-7-code",
-        "methodology_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#terminal-bench-4-0",
-        "benchmark_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "publisher": "Artificial Analysis",
-        "evidence_type": "independent",
-        "comparison_group": "aa-terminalbench-4.0-mini-swe-66x3",
-        "checked_at": "2026-10-19",
-        "evaluated_at": null,
-        "go_endpoint_tested": false,
-        "go_mapping": "same named base model; Go checkpoint, effort parity and routing unverified",
-        "note": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음.",
-        "status": "matched",
-        "cohort": "aa-terminalbench-4.0-mini-swe",
-        "score_pct": 1.010101,
         "evaluator": "Artificial Analysis",
         "harness": "mini-swe-agent",
         "metric": "pass@1 averaged over 3 repeats",
@@ -1686,31 +1535,31 @@
       }
     },
     {
-      "model": "Beam Free",
+      "model": "Beam Contributor",
       "developer": "Unknown",
       "provider": "Unknown (Go upstream routing undisclosed)",
       "input_price": 0,
       "output_price": 0,
       "cached_input": 0,
-      "context": "Unknown",
-      "reasoning": null,
-      "benchmark": "AA Terminal-Bench 4.0 reference: Beam 1.0 3% (rounded chart); exact free-offering checkpoint mapping unconfirmed, excluded from Coding/Value.",
-      "training": "No Training",
+      "context": "1,048,576 (live Go endpoint; max output 131,072)",
+      "reasoning": true,
+      "benchmark": "AA Terminal-Bench 4.0 reference: Beam 1.0 3% (rounded chart); free-offering checkpoint mapping unconfirmed, excluded from Coding/Value.",
+      "training": "May Train",
       "retention": "30 days",
       "chinese_model": null,
       "hosting": "Unknown (Go hosting region undisclosed)",
       "china_transfer": "Unknown",
       "coding_grade": "N/A",
       "value_grade": "N/A",
-      "privacy_risk": "Medium",
+      "privacy_risk": "High",
       "positioning": [],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Developer identity and model capabilities remain unverified. Official Go tables list Beam Free (beam-free): free input, output, and cached read; unlimited requests for a limited time; no training; 30-day retention. Region restrictions apply, including China, Hong Kong, and Macau; see https://opencode.ai/v2/docs/console/go/#usage-limits for the complete list. Developer, provider, context, reasoning, benchmark, hosting, data region, and promotion end date are undisclosed.",
+      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. 2026-12-02 KST: the official Go model list, limits table, price table and privacy table publish 'Beam Contributor' instead of 'Beam Free', and the official models pricing dataset gives it the same canonical model (reflection/beam-1.0-501b-a23b) as the previous Beam Free row. The live Go models endpoint serves it (release 2026-12-01, context 1,048,576, max output 131,072, reasoning effort low-medium-high-xhigh-max). Access stays free and unlimited for a limited time, but the free terms now permit training on prompts and completions with 30-day retention, so training and privacy risk are raised. Region restrictions are unchanged. Developer, provider, hosting region and promotion end date remain undisclosed.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy"
       ],
       "price_tiers": [
         {
-          "label": "Beam Free",
+          "label": "Beam Contributor",
           "input_price": 0,
           "output_price": 0,
           "cached_input": 0,
@@ -1718,12 +1567,12 @@
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-10-18",
+      "checked_at": "2026-12-02",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
         "reason": "AA의 Beam 1.0 TB4 결과(3%, 차트 반올림)는 확인했으나 이 무료 offering과 정확한 원모델/checkpoint 대응은 확인되지 않아 Coding 계산에 넣지 않습니다. 한시 무료는 Value 산정 제외입니다.",
-        "checked_at": "2026-10-21"
+        "checked_at": "2026-12-02"
       },
       "benchmark_source": "https://artificialanalysis.ai/models/reflection-beam"
     },

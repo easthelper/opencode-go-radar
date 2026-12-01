@@ -4620,24 +4620,10 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
-    "go:GLM-5.2": {
-      "catalog_id": "zhipuai/glm-5.2",
-      "status": "canonical",
-      "selection_id": "opencode-go/glm-5.2",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
     "go:Kimi K3": {
       "catalog_id": "moonshotai/kimi-k3",
       "status": "canonical",
       "selection_id": "opencode-go/kimi-k3",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "go:Kimi K2.7 Code": {
-      "catalog_id": "moonshotai/kimi-k2.7-code",
-      "status": "canonical",
-      "selection_id": "opencode-go/kimi-k2.7-code",
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
@@ -4746,26 +4732,12 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
-    "go:Step 5 Preview": {
+    "go:Step 5": {
       "catalog_id": "stepfun/step-5-preview",
       "status": "canonical",
       "selection_id": "opencode-go/step-5-preview",
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "go:Beam Free": {
-      "catalog_id": "reflection/beam-1.0-501b-a23b",
-      "status": "canonical",
-      "selection_id": "opencode-go/beam-free",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "go:HungerG Free": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode-go/hungerg-free",
-      "evidence": "https://opencode.ai/inference/go/v1/models",
-      "note": "Go endpoint는 hungerg-free를 stealth 모델(release 2026-11-24)로 제공하고 canonical_id를 노출하지 않습니다. 이 비교 스냅샷(checked 2026-11-18, population 608)은 해당 모델보다 먼저 생성되어 catalog_id 대응을 주장하지 않습니다. 익명·불명확 모델은 추정하지 않습니다."
     },
     "go:Iceman Contributor Free": {
       "catalog_id": null,
@@ -4788,6 +4760,34 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
+    "go:Qwen4 Max": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/qwen4-max",
+      "evidence": "https://models.opencode.ai/api.json",
+      "note": "Go endpoint는 canonical_model_id를 alibaba/qwen4-max로 표기하지만, 이 비교 데이터의 카탈로그 스냅샷(population 608)에 qwen4 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
+    },
+    "go:Hy4 flash": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/hy4-flash-free",
+      "evidence": "https://models.opencode.ai/api.json",
+      "note": "Go endpoint는 canonical_model_id를 tencent/hy4-flash로 표기하지만, 이 비교 데이터의 카탈로그 스냅샷에는 tencent/hy4와 hy4-preview만 있어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
+    },
+    "go:LongCat 2.5": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/longcat-2.5",
+      "evidence": "https://models.opencode.ai/api.json",
+      "note": "공식 api.json은 canonical_model_id를 meituan/longcat-2.5로 표기하지만, 현재 카탈로그 스냅샷(population 608)에 해당 모델 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
+    },
+    "go:Beam Contributor": {
+      "catalog_id": "reflection/beam-1.0-501b-a23b",
+      "status": "canonical",
+      "selection_id": "opencode-go/beam-contributor",
+      "evidence": "https://models.opencode.ai/api.json",
+      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
+    },
     "console:jev-1.13-free": {
       "catalog_id": null,
       "status": "unmapped",
@@ -4806,13 +4806,6 @@
       "catalog_id": "deepseek/deepseek-v4.1-flash",
       "status": "canonical",
       "selection_id": "opencode/deepseek-v4.1-flash-free",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "console:beam-free": {
-      "catalog_id": "reflection/beam-1.0-501b-a23b",
-      "status": "canonical",
-      "selection_id": "opencode/beam-free",
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
@@ -4851,20 +4844,6 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical ID 또는 유일한 정확한 이름 대응을 확인하지 못했습니다. 익명·불명확 모델은 추정하지 않습니다."
     },
-    "go:Qwen4 Max": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode-go/qwen4-max",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "Go endpoint는 canonical_model_id를 alibaba/qwen4-max로 표기하지만, 이 비교 데이터의 카탈로그 스냅샷(population 608)에 qwen4 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "go:Hy4 flash Free": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode-go/hy4-flash-free",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "Go endpoint는 canonical_model_id를 tencent/hy4-flash로 표기하지만, 이 비교 데이터의 카탈로그 스냅샷에는 tencent/hy4와 hy4-preview만 있어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
     "console:hy4-flash-free": {
       "catalog_id": null,
       "status": "unmapped",
@@ -4878,13 +4857,6 @@
       "selection_id": "opencode/tidepool-alpha-free",
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 Console models API에 canonical_id가 없고, 이 Data 카탈로그 스냅샷에도 Tidepool 이름의 항목이 없어 대응을 확정하지 않았습니다. 스텔스 모델은 추정하지 않습니다."
-    },
-    "go:LongCat 2.5": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode-go/longcat-2.5",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 api.json은 canonical_model_id를 meituan/longcat-2.5로 표기하지만, 현재 카탈로그 스냅샷(population 608)에 해당 모델 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
     "console:seaglass-alpha-free": {
       "catalog_id": null,

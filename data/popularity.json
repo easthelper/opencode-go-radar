@@ -104,8 +104,7 @@
       "change_pct": null,
       "daily_unique_users": 11000,
       "candidate_offering_ids": [
-        "go:Beam Free",
-        "console:beam-free"
+        "go:Beam Contributor"
       ],
       "mapping_status": "family_reference_only",
       "mapping_note": "모델 계열 대응 후보이며 Free/Go 경로별 귀속 및 실제 checkpoint는 미확인. —는 이번 7일 토큰 상위 5 스냅샷에 없는 값이며 0이 아님."
