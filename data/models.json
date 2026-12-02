@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1457,7 +1457,7 @@
       "value_grade": "N/A",
       "privacy_risk": "High",
       "positioning": [],
-      "notes": "2026-11-23 KST: the official Go privacy table states up to 55 days retention for Gemini 4 Argon (Google abuse monitoring, per Google's Gemini API Terms); the previous 0-day entry did not match the current table and is corrected. Training not used. Upstream routing, hosting region and cross-border transfer remain unverified. Context/reasoning are base-model specifications; Go limits and effort exposure remain unverified. Privacy filters do not establish processing region or authorize sensitive-code use. 2026-12-01 KST: the 50% token-price discount ended 2026-11-30. The live Go models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens), so the discounted tier is replaced by the full price and the separate base_prices block is retired. The Go landing table still shows 566 estimated requests per 5 hours against a $30 monthly limit, a figure published at the discounted price; the two official pages disagree, so the published estimate is left as-is and flagged instead of re-derived.",
+      "notes": "2026-11-23 KST: the official Go privacy table states up to 55 days retention for Gemini 4 Argon (Google abuse monitoring, per Google's Gemini API Terms); the previous 0-day entry did not match the current table and is corrected. Training not used. Upstream routing, hosting region and cross-border transfer remain unverified. Context/reasoning are base-model specifications; Go limits and effort exposure remain unverified. Privacy filters do not establish processing region or authorize sensitive-code use. 2026-12-01 KST: the 50% token-price discount ended 2026-11-30. The live Go models endpoint now returns the full price (4.00 input / 20.00 output / 0.20 cached read per 1M tokens), so the discounted tier is replaced by the full price and the separate base_prices block is retired. The Go landing table still shows 566 estimated requests per 5 hours against a $30 monthly limit, a figure published at the discounted price; the two official pages disagree, so the published estimate is left as-is and flagged instead of re-derived. 2026-12-03 KST: the Go monthly limit was cut from $30 to $15 and the landing limits table now publishes 142 (Go) / 566 (Go Plus) estimated requests per 5 hours, matching the live Go endpoint monthly usage of 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the earlier documented-versus-published disagreement is resolved, and token prices are unchanged at the full post-discount rates.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon"
@@ -1474,7 +1474,7 @@
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-03",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
@@ -1586,7 +1586,7 @@
       "input_price": 0,
       "output_price": 0,
       "cached_input": 0,
-      "context": "Unknown",
+      "context": "262,144 (live Go endpoint; max output 131,072)",
       "reasoning": null,
       "benchmark": "N/A",
       "training": "May Train",
@@ -1598,7 +1598,7 @@
       "value_grade": "N/A",
       "privacy_risk": "High",
       "positioning": [],
-      "notes": "Added on 2026-11-04 after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table and the live Go models endpoint all listed iceman-contributor-free. Official Go tables: free input, output and cached read; unlimited requests for a limited time; training Yes (free access is offered in exchange for permission to use prompts and completions to improve the model); retention Not ZDR. Developer, provider, context, reasoning, benchmark, hosting, data region and promotion end date are not published. Free is not treated as unlimited usage and this row is excluded from Coding/Value.",
+      "notes": "Added on 2026-11-04 after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table and the live Go models endpoint all listed iceman-contributor-free. Official Go tables: free input, output and cached read; unlimited requests for a limited time; training Yes (free access is offered in exchange for permission to use prompts and completions to improve the model); retention Not ZDR. Developer, provider, context, reasoning, benchmark, hosting, data region and promotion end date are not published. Free is not treated as unlimited usage and this row is excluded from Coding/Value. 2026-12-03 KST: the live Go models endpoint reports a 262,144 token context and 131,072 max output for iceman-contributor-free, so the previous 'Unknown' context is replaced; the endpoint still exposes no reasoning-effort metadata, so reasoning stays null. Free terms, training and retention are unchanged.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://opencode.ai/v2/docs/console/go/#usage-limits",
@@ -1614,7 +1614,7 @@
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-11-04",
+      "checked_at": "2026-12-03",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
