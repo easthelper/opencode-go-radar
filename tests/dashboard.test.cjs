@@ -116,15 +116,15 @@ assert.ok(!go.models.some(m=>m.model==='Gemini 4 Argon Contributor'));
 assert.ok(!usage.models['Gemini 4 Argon Contributor']);
 assert.equal(g.model_id,'gemini-4-argon');assert.equal(g.selection_id,'opencode-go/gemini-4-argon');
 assert.equal(g.training,'No Training');assert.equal(g.retention,'Up to 55 days (Google abuse monitoring)');
-assert.equal(u.monthly_usage_usd,30);assert.equal(u.promotional_monthly_usage_usd,undefined);
-assert.deepEqual([u.requests_5h,u.requests_week,u.requests_month],[283,708,1415]);
+assert.equal(u.monthly_usage_usd,15);assert.equal(u.promotional_monthly_usage_usd,undefined);
+assert.deepEqual([u.requests_5h,u.requests_week,u.requests_month],[142,355,710]);
 assert.ok(!('promotional_requests_5h' in u));
 sandbox.gemini={...g,...u,offering:'go'};
-for(const [day,price,requests] of [['2026-11-30',4,1415],['2026-12-01',4,1415]]){
+for(const [day,price,requests] of [['2026-11-30',4,710],['2026-12-01',4,710]]){
  sandbox.Date=class extends Date {toISOString(){return day+'T12:00:00.000Z';}};
  assert.equal(run('isPromotionActive(gemini)'),false);
  assert.equal(run('activePrice(gemini,"input_price")'),price);
- assert.equal(run('effectiveMonthlyUsage(gemini)'),30);
+ assert.equal(run('effectiveMonthlyUsage(gemini)'),15);
  assert.equal(run('effectiveRequestsMonth(gemini)'),requests);
  assert.equal(run('codingScore(gemini)'),null);assert.equal(run('valueIndex(gemini)'),null);
  assert.equal(run('privacyEligibility(gemini).noTraining'),true);

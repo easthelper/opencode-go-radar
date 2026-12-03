@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -415,6 +415,56 @@
         "harness": "mini-swe-agent",
         "metric": "pass@1 averaged over 3 repeats",
         "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음."
+      }
+    },
+    {
+      "model": "GLM-5.4",
+      "model_id": "glm-5.4",
+      "selection_id": "opencode-go/glm-5.4",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "Z.ai",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 1.4,
+      "output_price": 4.4,
+      "cached_input": 0.26,
+      "context": "1,000,000 (live Go endpoint; max output 131,072)",
+      "reasoning": true,
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [
+        "성능 우선"
+      ],
+      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves glm-5.4 with cost.text input 1.40 / output 4.40 / cached read 0.26 per 1M tokens, context 1,000,000, output 131,072, and monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 198 (Go) / 792 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text/image/PDF input. Privacy gap: the Go docs privacy table has no GLM-5.4 row yet, so training=false and zdr=true come only from the live Go endpoint's go flags; hosting region and cross-border transfer are not established. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value rather than scored low.",
+      "sources": [
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://opencode.ai/go"
+      ],
+      "reasoning_effort": "low, high, max (Go endpoint capability list)",
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "price_tiers": [
+        {
+          "label": "GLM-5.4",
+          "input_price": 1.4,
+          "output_price": 4.4,
+          "cached_input": 0.26,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-04",
+      "cached_write": null,
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "2026-12-03 공개된 신모델로 AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-04"
       }
     },
     {
@@ -1673,6 +1723,56 @@
       "benchmark_source": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
       "reasoning_effort": "low, medium, high, xhigh, max (default); native API, Go exposure unverified",
       "capability_source": "https://platform.minimax.io/docs/guides/text-generation"
+    },
+    {
+      "model": "MiniMax M4",
+      "model_id": "minimax-m4",
+      "selection_id": "opencode-go/minimax-m4",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "MiniMax",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0.8,
+      "output_price": 3.1,
+      "cached_input": 0.05,
+      "context": "1,000,000 (live Go endpoint; max output 262,144)",
+      "reasoning": true,
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days (live Go endpoint ZDR flag; docs privacy table row not yet published)",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [
+        "성능 우선"
+      ],
+      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves minimax-m4 with cost.text input 0.80 / output 3.10 / cached read 0.05 per 1M tokens, context 1,000,000, output 262,144, monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 790 (Go) / 3,160 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text and image input, reasoning effort low..max with max as default. Privacy gap: the Go docs privacy table has no MiniMax M4 row yet, so training=false and zdr=true come only from the live Go endpoint's go flags. Upstream routing, hosting region and cross-border transfer are not established. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value.",
+      "sources": [
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://opencode.ai/go"
+      ],
+      "reasoning_effort": "low, medium, high, xhigh, max (default max); Go endpoint capability list",
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "price_tiers": [
+        {
+          "label": "MiniMax M4",
+          "input_price": 0.8,
+          "output_price": 3.1,
+          "cached_input": 0.05,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-04",
+      "cached_write": null,
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "2026-12-03 공개된 신모델로 AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-04"
+      }
     },
     {
       "model": "Kimi K3.1 Pro",
