@@ -441,7 +441,7 @@
       "positioning": [
         "성능 우선"
       ],
-      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves glm-5.4 with cost.text input 1.40 / output 4.40 / cached read 0.26 per 1M tokens, context 1,000,000, output 131,072, and monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 198 (Go) / 792 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text/image/PDF input. Privacy gap: the Go docs privacy table has no GLM-5.4 row yet, so training=false and zdr=true come only from the live Go endpoint's go flags; hosting region and cross-border transfer are not established. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value rather than scored low.",
+      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves glm-5.4 with cost.text input 1.40 / output 4.40 / cached read 0.26 per 1M tokens, context 1,000,000, output 131,072, and monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 198 (Go) / 792 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text/image/PDF input. 2026-12-05 KST: the Go docs privacy table now publishes a GLM-5.4 row at 0 days retention, matching the live endpoint's training=false and zdr=true flags, so the earlier privacy-table gap is closed; hosting region and cross-border transfer remain unestablished. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value rather than scored low.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models",
@@ -459,7 +459,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-05",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
@@ -1738,7 +1738,7 @@
       "reasoning": true,
       "benchmark": "N/A",
       "training": "No Training",
-      "retention": "0 days (live Go endpoint ZDR flag; docs privacy table row not yet published)",
+      "retention": "0 days",
       "chinese_model": true,
       "hosting": "Unknown (Go hosting region undisclosed)",
       "china_transfer": "Unknown",
@@ -1748,7 +1748,7 @@
       "positioning": [
         "성능 우선"
       ],
-      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves minimax-m4 with cost.text input 0.80 / output 3.10 / cached read 0.05 per 1M tokens, context 1,000,000, output 262,144, monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 790 (Go) / 3,160 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text and image input, reasoning effort low..max with max as default. Privacy gap: the Go docs privacy table has no MiniMax M4 row yet, so training=false and zdr=true come only from the live Go endpoint's go flags. Upstream routing, hosting region and cross-border transfer are not established. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value.",
+      "notes": "2026-12-04 KST: added from official sources only. The live Go models endpoint serves minimax-m4 with cost.text input 0.80 / output 3.10 / cached read 0.05 per 1M tokens, context 1,000,000, output 262,144, monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams); the Go landing limits table publishes 790 (Go) / 3,160 (Go Plus) estimated requests per 5 hours with a $15 / $60 monthly limit. Release date 2026-12-03, closed weights, text and image input, reasoning effort low..max with max as default. 2026-12-05 KST: the Go docs privacy table now publishes a MiniMax M4 row at 0 days retention, matching the live endpoint's training=false and zdr=true flags, so the earlier privacy-table gap is closed and the retention qualifier is removed; upstream routing, hosting region and cross-border transfer remain unestablished. No AA model page exists (404 on 2026-12-04), so the row stays unscored and is excluded from Coding/Value.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models",
@@ -1766,7 +1766,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-04",
+      "checked_at": "2026-12-05",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",

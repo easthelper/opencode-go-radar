@@ -4878,6 +4878,13 @@
       "selection_id": "opencode-go/minimax-m4",
       "evidence": "https://opencode.ai/inference/go/v1/models",
       "note": "2026-12-04 신규 Go 모델. 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 minimax/MiniMax-M4 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "console:subq-savant-1.4-free": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode/subq-savant-1.4-free",
+      "evidence": "https://opencode.ai/inference/v1/models",
+      "note": "Console 무료 제공(2026-12-04 공개). Console models API는 canonical_id subquadratic/subq-savant-1.4를 발행하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 SubQ 항목이 없어 catalog_id 대응을 확정하지 않았습니다. 추정 매핑은 하지 않습니다."
     }
   }
 }
