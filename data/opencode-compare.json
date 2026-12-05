@@ -4885,6 +4885,13 @@
       "selection_id": "opencode/subq-savant-1.4-free",
       "evidence": "https://opencode.ai/inference/v1/models",
       "note": "Console 무료 제공(2026-12-04 공개). Console models API는 canonical_id subquadratic/subq-savant-1.4를 발행하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 SubQ 항목이 없어 catalog_id 대응을 확정하지 않았습니다. 추정 매핑은 하지 않습니다."
+    },
+    "console:tinsel-alpha-free": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode/tinsel-alpha-free",
+      "evidence": "https://opencode.ai/inference/v1/models",
+      "note": "Console 무료 제공(2026-12-04 공개). Console models API는 canonical_id를 발행하지 않고, 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에도 Tinsel 항목이 없어 catalog_id 대응을 확정하지 않았습니다. 스텔스 모델은 추정하지 않습니다."
     }
   }
 }
