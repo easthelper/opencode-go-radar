@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1917,6 +1917,57 @@
         "status": "unavailable",
         "reason": "2026-11-16 공개된 신모델로 AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
         "checked_at": "2026-11-17"
+      }
+    },
+    {
+      "model": "SubQ Savant 1.4 Free",
+      "model_id": "subq-savant-1.4-free",
+      "selection_id": "opencode-go/subq-savant-1.4-free",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
+      "developer": "Subquadratic",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0,
+      "output_price": 0,
+      "cached_input": 0,
+      "context": "4,194,304 (live Go endpoint; max output 4,194,304)",
+      "reasoning": true,
+      "reasoning_effort": "low, high (default), max; Go exposure per live endpoint",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "Not ZDR (requests retained and may be reviewed by the provider to detect misuse; duration undisclosed)",
+      "chinese_model": null,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "Added 2026-12-07 KST: the official Go landing (32 included models), the Go privacy table and the live Go models endpoint all list subq-savant-1.4-free on Go, Go Plus and Go Teams at Free input, output and cached read with Unlimited requests. The Go privacy table marks it Not ZDR, and the Go footnote says it is free for a limited time with no published end date. Official training term: not used to train models, but requests are retained and may be reviewed by the provider to detect misuse, so training is No Training while retention is not zero and its duration is not published. Google-style region gating is not indicated (limited_regions false), but upstream routing, hosting region and cross-border transfer are not established. Native metadata from the live endpoint: canonical subquadratic/subq-savant-1.4, beta, closed weights, text/image/PDF input, 4,194,304 context and max output, reasoning effort low/high/max with high as default, tool calling, structured output, implicit caching; the Responses API is the recommended path. Free is not treated as unlimited usage and this row is excluded from Coding/Value. Separate from the Console free offering of the same model, which has its own daily request limit.",
+      "sources": [
+        "https://opencode.ai/docs/console/go/",
+        "https://opencode.ai/console/go",
+        "https://opencode.ai/inference/go/v1/models"
+      ],
+      "price_tiers": [
+        {
+          "label": "SubQ Savant 1.4 Free",
+          "input_price": 0,
+          "output_price": 0,
+          "cached_input": 0,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/console/go/",
+      "checked_at": "2026-12-07",
+      "cached_write": null,
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-07",
+        "sources_tried": [
+          "https://artificialanalysis.ai/models/subq-savant-1.4",
+          "https://artificialanalysis.ai/models/subq-savant"
+        ]
       }
     }
   ],
