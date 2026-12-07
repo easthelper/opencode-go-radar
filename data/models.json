@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1285,129 +1285,6 @@
       }
     },
     {
-      "model": "Hy4 preview",
-      "developer": "Tencent",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0.834,
-      "output_price": 2.501,
-      "cached_input": 0.042,
-      "context": "1M",
-      "reasoning": true,
-      "benchmark": "N/A",
-      "training": "No Training",
-      "retention": "0 days",
-      "chinese_model": true,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "Medium",
-      "positioning": [
-        "성능 우선",
-        "균형형"
-      ],
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://huggingface.co/tencent/Hy4-preview"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified.  Earlier numeric coding benchmark not reverified; omitted pending primary evidence.",
-      "reasoning_effort": "high default / no_think for direct responses; model template",
-      "capability_source": "https://huggingface.co/tencent/Hy4-preview",
-      "price_tiers": [
-        {
-          "label": "Hy4 preview",
-          "input_price": 0.834,
-          "output_price": 2.501,
-          "cached_input": 0.042,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-10-18",
-      "cached_write": null,
-      "coding_evaluation": {
-        "status": "unavailable",
-        "reason": "같은 원모델의 AA Terminal-Bench 4.0 결과를 확인하지 못했습니다. 기존 개발사 벤치마크는 별도로 참고하세요.",
-        "checked_at": "2026-10-19"
-      }
-    },
-    {
-      "model": "Hy3",
-      "developer": "Tencent",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0.14,
-      "output_price": 0.58,
-      "cached_input": 0.035,
-      "context": "256K",
-      "reasoning": true,
-      "benchmark": "Terminal-Bench 2.1 71.7 (developer model-card evaluation export; scaffold not established in this audit)",
-      "training": "No Training",
-      "retention": "0 days",
-      "chinese_model": true,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "Medium",
-      "positioning": [
-        "가성비 우선",
-        "저가 서브에이전트"
-      ],
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://huggingface.co/tencent/Hy3"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Earlier SWE-bench Verified 78 and SWE-bench Pro 57.9 not reverified; omitted.",
-      "capability_source": "https://huggingface.co/tencent/Hy3",
-      "price_tiers": [
-        {
-          "label": "Hy3",
-          "input_price": 0.14,
-          "output_price": 0.58,
-          "cached_input": 0.035,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-10-18",
-      "cached_write": null,
-      "coding_evaluation": {
-        "model": "Hy3",
-        "evaluated_model": "Hy3",
-        "model_slug": "hy3",
-        "model_source": "https://artificialanalysis.ai/models/hy3",
-        "benchmark": "Terminal-Bench 4.0",
-        "benchmark_version": "4.0",
-        "score": 0.505051,
-        "unit": "percent",
-        "scoring": "pass@1 averaged over 3 repeats",
-        "tasks": 66,
-        "repeats": 3,
-        "scaffold": "mini-swe-agent",
-        "scaffold_version": null,
-        "effort": null,
-        "effort_note": "AA row effort not separately labeled",
-        "source": "https://artificialanalysis.ai/models/hy3",
-        "methodology_source": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#terminal-bench-4-0",
-        "benchmark_source": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "publisher": "Artificial Analysis",
-        "evidence_type": "independent",
-        "comparison_group": "aa-terminalbench-4.0-mini-swe-66x3",
-        "checked_at": "2026-10-19",
-        "evaluated_at": null,
-        "go_endpoint_tested": false,
-        "go_mapping": "same named base model; Go checkpoint, effort parity and routing unverified",
-        "note": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음.",
-        "status": "matched",
-        "cohort": "aa-terminalbench-4.0-mini-swe",
-        "score_pct": 0.505051,
-        "evaluator": "Artificial Analysis",
-        "harness": "mini-swe-agent",
-        "metric": "pass@1 averaged over 3 repeats",
-        "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음."
-      }
-    },
-    {
       "model": "Claude Haiku 5.5",
       "developer": "Anthropic",
       "provider": "Unknown (Go upstream routing undisclosed)",
@@ -1556,7 +1433,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "2026-12-01 KST: Step 5 replaces Step 5 Preview in Go. The Go docs privacy table, the Go landing limits/pricing table (badged New) and the live Go models endpoint (step-5, release 2026-11-30) all publish 'Step 5', while 'Step 5 Preview' is gone from all three, so the row is re-identified rather than kept as a second model. Token prices (1.00 input / 2.70 output / 0.10 cached read per 1M), the $15 Go monthly limit and the 426 estimated requests per 5 hours are unchanged from the Preview row. Artificial Analysis evaluates the retail Step 5 separately (released 2026-11-30) but publishes no Terminal-Bench 4.0 result for it, so the earlier Step 5 Preview score is not carried over; AA now marks Terminal-Bench 4.0 as legacy in favour of 4.1. Upstream routing, hosting region and cross-border transfer are not established. Retention 0 days and no training per the Go privacy table.",
+      "notes": "2026-12-01 KST: Step 5 replaces Step 5 Preview in Go. The Go docs privacy table, the Go landing limits/pricing table (badged New) and the live Go models endpoint (step-5, release 2026-11-30) all publish 'Step 5', while 'Step 5 Preview' is gone from all three, so the row is re-identified rather than kept as a second model. Token prices (1.00 input / 2.70 output / 0.10 cached read per 1M), the $15 Go monthly limit and the 426 estimated requests per 5 hours are unchanged from the Preview row. Artificial Analysis evaluates the retail Step 5 separately (released 2026-11-30) but publishes no Terminal-Bench 4.0 result for it, so the earlier Step 5 Preview score is not carried over; AA now marks Terminal-Bench 4.0 as legacy in favour of 4.1. Upstream routing, hosting region and cross-border transfer are not established. Retention 0 days and no training per the Go privacy table. 2026-12-08 KST: the Go landing page now badges Step 5 'Limited time' and publishes a higher allowance ($60 Go / $180 Go Plus monthly, 1,700 / 5,110 estimated requests per 5 hours), and the live Go models endpoint returns monthly_usage 60 / 180 for the same model; token prices and the 1M context are unchanged. No end date is published for the higher limits.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/go",
@@ -1575,7 +1452,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-08",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "subscription_usd_per_month": 10,
   "limit_policy": {
     "five_hour_fraction": 0.2,
@@ -26,7 +26,7 @@
       "Kimi Code": "The session-header request in issue #3506 was closed as not planned."
     }
   },
-  "note": "2026-12-07 KST: Go adds SubQ Savant 1.4 Free (subq-savant-1.4-free: 0 in / 0 out / 0 cached read, 4M context, unlimited requests, Not ZDR, free for a limited time with no published end date), taking the official Go landing and the live Go models endpoint to 32 chat models. No existing model was removed, renamed in effect, re-priced or re-limited, and no Go monthly limit, request estimate or promotion end date changed. The Go Plus monthly limit in the current tables is 2x to 4x Go for every model (for example GLM-5.3 $200 Go / $400 Go Plus), so the limit_policy range is updated from the earlier 2x to 8x. No Console change: token prices, the 60%-off GLM 5.3 / DeepSeek V4.1 Flash rows, the Mistral Large 4 50%-off row, the Gemini 3.6/3.7/3.8 Flash discounts through 2026-12-31, the free-model list and the deprecated-models table are unchanged; DeepSeek ZDR remains valid through 2026-12-31.",
+  "note": "2026-12-08 KST: Step 5's Go allowance is raised for a limited time ($15 -> $60 Go monthly, $60 -> $180 Go Plus; 426 -> 1,700 estimated requests per 5 hours on Go, 1,700 -> 5,110 on Go Plus), recorded as a promotion with no published end date. The Go landing page, the Go privacy table and the live Go models endpoint all now list 30 chat models: Hy4 preview (hy4-preview) and Hy3 (hy3) are gone from all three, so both rows are removed. No other Go model was added, renamed, re-priced or re-limited. Go Plus remains 2x to 4x Go on every model in the current tables (GLM-5.3 $200/$400, Hy4 $60/$240, Step 5 $60/$180). Console is tracked separately in console.json: Amazon Ergo 1.0 and DeepSeek V4.1 Flash Ultra Fast are new pay-as-you-go rows there; no Go value is copied into them and no Console promo or token price changed. DeepSeek ZDR remains valid through 2026-12-31.",
   "models": {
     "Grok 4.7": {
       "monthly_usage_usd": 15,
@@ -123,18 +123,6 @@
       "requests_month": 13500,
       "notes": "Added 2026-11-05 from the Go tab of the official price table and estimated-request table. The Go landing page also shows Go Plus $240 monthly usage and 10,840 estimated requests per 5 hours; only the Go tab is recorded here, consistent with the other rows."
     },
-    "Hy4 preview": {
-      "monthly_usage_usd": 30,
-      "requests_5h": 1350,
-      "requests_week": 3380,
-      "requests_month": 6770
-    },
-    "Hy3": {
-      "monthly_usage_usd": 60,
-      "requests_5h": 4300,
-      "requests_week": 10750,
-      "requests_month": 21500
-    },
     "GPT 6 Luna": {
       "monthly_usage_usd": 15,
       "requests_5h": 4230,
@@ -158,7 +146,13 @@
       "requests_5h": 426,
       "requests_week": 1065,
       "requests_month": 2130,
-      "notes": "2026-12-01 KST: the Go limits/pricing table, the Go docs privacy table and the live Go models endpoint now publish 'Step 5' (release 2026-11-30) and no longer list 'Step 5 Preview', so the row is renamed. The $15 Go monthly limit, the 15 / 60 Go Teams usage and the 426 (Go) / 1,700 (Go Plus) estimated requests per 5 hours are unchanged; weekly and monthly counts keep the documented 20/50/100 window split."
+      "notes": "2026-12-08 KST: the official Go landing page badges Step 5 'Limited time' and publishes $60 Go / $180 Go Plus monthly usage with 1,700 / 5,110 estimated requests per 5 hours; the live Go models endpoint returns monthly_usage 60 / 180. The pre-promotion $15 Go base and its 426 / 1,065 / 2,130 request estimates stay in the base fields, and the raised allowance is recorded in the promotional_* fields. Week and month counts follow the documented 20/50/100 window split (week = month/2, month = 5h x 5). No end date is published for the higher limits, so promotion_end stays null. Token prices are unchanged.",
+      "promotion": "Higher usage limits for a limited time (Go $60 / Go Plus $180 monthly; 1,700 / 5,110 est. requests per 5 hours)",
+      "promotion_end": null,
+      "promotional_monthly_usage_usd": 60,
+      "promotional_requests_5h": 1700,
+      "promotional_requests_week": 4250,
+      "promotional_requests_month": 8500
     },
     "Beam Contributor": {
       "monthly_usage_usd": null,
