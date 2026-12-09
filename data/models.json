@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1845,6 +1845,54 @@
           "https://artificialanalysis.ai/models/subq-savant-1.4",
           "https://artificialanalysis.ai/models/subq-savant"
         ]
+      }
+    },
+    {
+      "model": "Muse Ember 1.1 Free",
+      "model_id": "muse-ember-1.1-free",
+      "selection_id": "opencode-go/muse-ember-1.1-free",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
+      "developer": "Meta",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0,
+      "output_price": 0,
+      "cached_input": 0,
+      "cached_write": null,
+      "context": "1,048,576 (live Go endpoint; max output 270,000)",
+      "reasoning": true,
+      "reasoning_effort": "minimal, low, medium, high, xhigh, max; Go exposure per live endpoint",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "30 days",
+      "chinese_model": false,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "Added 2026-12-10 KST as a Go chat offering. The live Go models endpoint serves muse-ember-1.1-free with type chat, cost 0 input/output/cached read and go.monthly_usage null; the official Go privacy table lists it with 30 days retention and the Go usage-limits section names it as free for a limited time and limited to regions permitted by Meta's Geographic Use Policy. The Go landing page's included-models table (30 models) does not list it and publishes no Go monthly limit or estimated-request figure for it, so those fields stay null and unlimited is not asserted; the landing-versus-endpoint gap is recorded, not guessed. Official training term: prompts and completions are not used to train models, but data is retained 30 days. Upstream routing, hosting region and cross-border transfer are not established. Native metadata from the live endpoint: canonical meta/muse-ember-1.1, release 2026-12-09, text/image/video/PDF input, 1,048,576 context, 270,000 max output, reasoning effort minimal through max, tool calling, structured output; Responses API is the recommended path. No Terminal-Bench 4.0 score published for it, so Coding/Value are excluded rather than scored low. Separate from the Console free offering of the same model, which has its own daily request limit.",
+      "sources": [
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/go",
+        "https://opencode.ai/inference/go/v1/models"
+      ],
+      "price_tiers": [
+        {
+          "label": "Muse Ember 1.1 Free",
+          "input_price": 0,
+          "output_price": 0,
+          "cached_input": 0,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-10",
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "AA 모델 페이지(artificialanalysis.ai/models/muse-ember-1-1)는 있으나, AA가 2026-12-08에 지수 기준을 Terminal-Bench 4.1로 교체하고 4.0을 deprecated 처리해 이 대시보드의 TB 4.0 코호트 점수가 없습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-10",
+        "source": "https://artificialanalysis.ai/models/muse-ember-1-1"
       }
     }
   ],

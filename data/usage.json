@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "subscription_usd_per_month": 10,
   "limit_policy": {
     "five_hour_fraction": 0.2,
@@ -26,7 +26,7 @@
       "Kimi Code": "The session-header request in issue #3506 was closed as not planned."
     }
   },
-  "note": "2026-12-08 KST: Step 5's Go allowance is raised for a limited time ($15 -> $60 Go monthly, $60 -> $180 Go Plus; 426 -> 1,700 estimated requests per 5 hours on Go, 1,700 -> 5,110 on Go Plus), recorded as a promotion with no published end date. The Go landing page, the Go privacy table and the live Go models endpoint all now list 30 chat models: Hy4 preview (hy4-preview) and Hy3 (hy3) are gone from all three, so both rows are removed. No other Go model was added, renamed, re-priced or re-limited. Go Plus remains 2x to 4x Go on every model in the current tables (GLM-5.3 $200/$400, Hy4 $60/$240, Step 5 $60/$180). Console is tracked separately in console.json: Amazon Ergo 1.0 and DeepSeek V4.1 Flash Ultra Fast are new pay-as-you-go rows there; no Go value is copied into them and no Console promo or token price changed. DeepSeek ZDR remains valid through 2026-12-31.",
+  "note": "2026-12-10 KST: Go gains Muse Ember 1.1 Free (muse-ember-1.1-free) as a free chat model - the live Go models endpoint serves it and the Go docs list it in the privacy table and the free-model text, while the Go landing included-models table still shows 30 models and no allowance for it, so no monthly limit or request estimate is recorded and unlimited is not asserted. Go is otherwise unchanged: the landing limits table, the Go privacy table and the live endpoint keep the same 30 tracked models with the same limits, estimates and token prices, Step 5 still on its limited-time $60, and DeepSeek ZDR still valid through 2026-12-31. Console changes are tracked separately in console.json.\n\n2026-12-08 KST: Step 5's Go allowance is raised for a limited time ($15 -> $60 Go monthly, $60 -> $180 Go Plus; 426 -> 1,700 estimated requests per 5 hours on Go, 1,700 -> 5,110 on Go Plus), recorded as a promotion with no published end date. The Go landing page, the Go privacy table and the live Go models endpoint all now list 30 chat models: Hy4 preview (hy4-preview) and Hy3 (hy3) are gone from all three, so both rows are removed. No other Go model was added, renamed, re-priced or re-limited. Go Plus remains 2x to 4x Go on every model in the current tables (GLM-5.3 $200/$400, Hy4 $60/$240, Step 5 $60/$180). Console is tracked separately in console.json: Amazon Ergo 1.0 and DeepSeek V4.1 Flash Ultra Fast are new pay-as-you-go rows there; no Go value is copied into them and no Console promo or token price changed. DeepSeek ZDR remains valid through 2026-12-31.",
   "models": {
     "Grok 4.7": {
       "monthly_usage_usd": 15,
@@ -238,6 +238,16 @@
       "promotion": "Free for a limited time",
       "promotion_end": null,
       "notes": "Official Go tables publish Unlimited (∞) requests and no dollar monthly limit for this row on Go, Go Plus and Go Teams, so the dollar and request fields stay null rather than being derived. Free access continues only for the limited-time promotion and the end date is not published; official privacy is No Training with Not ZDR retention. This row is Go-only and does not describe the Console free offering of the same model, which has its own daily request limit."
+    },
+    "Muse Ember 1.1 Free": {
+      "monthly_usage_usd": null,
+      "requests_5h": null,
+      "requests_week": null,
+      "requests_month": null,
+      "unlimited": null,
+      "promotion": "Free for a limited time",
+      "promotion_end": null,
+      "notes": "2026-12-10 KST: Muse Ember 1.1 Free is served by the live Go models endpoint as a chat model with cost 0 and go.monthly_usage null, and the official Go docs list it in both the privacy table (30 days) and the usage-limits free-model text (free for a limited time, limited to regions permitted by Meta's Geographic Use Policy). The Go landing page's included-models table still lists 30 models and publishes no Go monthly limit or estimated requests for this one, so the dollar and request fields stay null and unlimited is NOT asserted (unlike Beam/Iceman/SubQ, whose rows the landing table marks with an explicit infinity). The landing-versus-endpoint discrepancy is recorded, not resolved. The other 30 Go rows are unchanged: same monthly limits (Step 5 still on its limited-time $60), same 5h/week/month estimates and token prices, DeepSeek ZDR still valid through 2026-12-31. This row is Go-only and does not describe the Console free offering of the same model, which has its own daily request limit."
     }
   }
 }
