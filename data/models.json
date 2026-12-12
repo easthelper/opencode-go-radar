@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-13",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1871,7 +1871,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Added 2026-12-10 KST as a Go chat offering. The live Go models endpoint serves muse-ember-1.1-free with type chat, cost 0 input/output/cached read and go.monthly_usage null; the official Go privacy table lists it with 30 days retention and the Go usage-limits section names it as free for a limited time and limited to regions permitted by Meta's Geographic Use Policy. 2026-12-11 KST: the Go landing page included-models table now lists it too, with an explicit infinity for Go and Go Plus (31 of 31 models), so the allowance is recorded as unlimited in usage.json; the token price stays Free. Official training term: prompts and completions are not used to train models, but data is retained 30 days. Upstream routing, hosting region and cross-border transfer are not established. Native metadata from the live endpoint: canonical meta/muse-ember-1.1, release 2026-12-09, text/image/video/PDF input, 1,048,576 context, 270,000 max output, reasoning effort minimal through max, tool calling, structured output; Responses API is the recommended path. No Terminal-Bench 4.0 score published for it, so Coding/Value are excluded rather than scored low. Separate from the Console free offering of the same model, which has its own daily request limit.",
+      "notes": "Added 2026-12-10 KST as a Go chat offering. The live Go models endpoint serves muse-ember-1.1-free with type chat, cost 0 input/output/cached read and go.monthly_usage null; the official Go privacy table lists it with 30 days retention and the Go usage-limits section names it as free for a limited time and limited to regions permitted by Meta's Geographic Use Policy. 2026-12-11 KST: the Go landing page included-models table now lists it too, with an explicit infinity for Go and Go Plus (31 of 31 models), so the allowance is recorded as unlimited in usage.json; the token price stays Free. Official training term: prompts and completions are not used to train models, but data is retained 30 days. Upstream routing, hosting region and cross-border transfer are not established. Native metadata from the live endpoint: canonical meta/muse-ember-1.1, release 2026-12-09, text/image/video/PDF input, 1,048,576 context, 270,000 max output, reasoning effort minimal through max, tool calling, structured output; Responses API is the recommended path. No Terminal-Bench 4.0 score published for it, so Coding/Value are excluded rather than scored low. Separate from the Console free offering of the same model, which has its own daily request limit. 2026-12-13 KST: the Go landing included-models table now shows 30 models and no longer lists muse-ember-1.1-free, while the Go docs privacy table, the Go usage-limits note and the live Go models endpoint still list it; the row stays active with the landing-versus-docs gap recorded rather than resolved, and the unlimited allowance is unchanged.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/go",
@@ -1887,7 +1887,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-13",
       "coding_evaluation": {
         "status": "unavailable",
         "reason": "AA 모델 페이지(artificialanalysis.ai/models/muse-ember-1-1)는 있으나, AA가 2026-12-08에 지수 기준을 Terminal-Bench 4.1로 교체하고 4.0을 deprecated 처리해 이 대시보드의 TB 4.0 코호트 점수가 없습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",

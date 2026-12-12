@@ -4844,13 +4844,6 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 Console models API에 canonical_id가 없고, 이 Data 카탈로그 스냅샷에도 Tidepool 이름의 항목이 없어 대응을 확정하지 않았습니다. 스텔스 모델은 추정하지 않습니다."
     },
-    "console:seaglass-alpha-free": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode/seaglass-alpha-free",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 Console models API에 canonical_id가 없고, 이 Data 카탈로그 스냅샷에도 Seaglass 이름의 항목이 없어 대응을 확정하지 않았습니다. 스텔스 모델은 추정하지 않습니다."
-    },
     "go:GLM-5.4": {
       "catalog_id": null,
       "status": "unmapped",
