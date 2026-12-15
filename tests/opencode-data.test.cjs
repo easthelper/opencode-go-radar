@@ -11,7 +11,7 @@ for(const [id,m] of Object.entries(d.offerings)){
  for(const field of ['input_price','output_price','training','retention','monthly_usage_usd','coding_evaluation'])assert.ok(!(field in m));
 }
 for(const name of ['jev-1.13-free','big-pickle'])assert.equal(d.offerings['console:'+name].catalog_id,null);
-assert.equal(d.offerings['console:flint-40b-free'].catalog_id,'recursive/flint');
+assert.equal(d.offerings['console:flint-v1.1-free'].catalog_id,null);
 assert.equal(d.offerings['go:Beam Contributor'].catalog_id,'reflection/beam-1.0-501b-a23b');
 assert.equal(d.offerings['go:Gemini 4 Argon'].status,'canonical');
 assert.equal(d.offerings['go:Muse Spark 1.3 Contributor'].status,'canonical');

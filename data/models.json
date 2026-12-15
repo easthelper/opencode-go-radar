@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1142,7 +1142,7 @@
         "성능 우선",
         "가성비 우선"
       ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Native API deepseek-flash now V4.1-Flash-1017 per https://api-docs.deepseek.com/ ; no proof Go same checkpoint. Go zero-retention agreement is renewed monthly and the current agreement is valid through December 31, 2026. 2026-11-26 KST: the official Go privacy section moved the DeepSeek ZDR end date forward from 2026-11-30 to 2026-12-31, so the retention field is updated to match. Peak pricing applies Monday–Friday 01:00–04:00 and 06:00–10:00 UTC; all other times, including weekends, are off-peak. 2026-11-28 KST: the Go landing limits table (https://opencode.ai/go) and the live Go models endpoint both display this offering as \"DeepSeek V4.1 Flash 1017\", matching the checkpoint Artificial Analysis evaluated, while the Go docs privacy table still prints the short name; the earlier note that the Go checkpoint was unconfirmed is withdrawn. The display label is the only official evidence of the served checkpoint and no separate official statement ties it to an API checkpoint, so the coding evaluation stays unconfirmed rather than re-scored. Token prices, monthly usage and request estimates are unchanged. Official Go workspace privacy settings govern access: the owner or admin must allow Global under Settings > Privacy > Regions for this restricted model. This access setting does not establish the upstream hosting or processing region. 2026-12-15 KST: the live Go models endpoint now returns this offering as \"DeepSeek V4.1 Flash 1214\" (canonical deepseek/deepseek-v4.1-flash-1214, release_date 2026-12-14, described as the December 14 update with improved long-horizon agentic tasks, computer use and project building), while the Go landing limits table still prints \"DeepSeek V4.1 Flash 1017\", the Go docs privacy table prints the short name, and the Console offering still lists deepseek-v4.1-flash on canonical 1017. Token prices (0.15 / 0.60 / 0.003 off-peak, 0.30 / 1.20 / 0.006 peak), the $100 Go monthly limit, the 43,300 estimated requests per 5 hours and the 1M context are unchanged. The row keeps the landing-table name and the 1017-versus-1214 label gap is recorded instead of resolved. Artificial Analysis publishes no 1214 page (404 on 2026-12-15), so the coding evaluation stays checkpoint_unconfirmed and Value stays excluded.",
+      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Native API deepseek-flash now V4.1-Flash-1017 per https://api-docs.deepseek.com/ ; no proof Go same checkpoint. Go zero-retention agreement is renewed monthly and the current agreement is valid through December 31, 2026. 2026-11-26 KST: the official Go privacy section moved the DeepSeek ZDR end date forward from 2026-11-30 to 2026-12-31, so the retention field is updated to match. Peak pricing applies Monday–Friday 01:00–04:00 and 06:00–10:00 UTC; all other times, including weekends, are off-peak. 2026-11-28 KST: the Go landing limits table (https://opencode.ai/go) and the live Go models endpoint both display this offering as \"DeepSeek V4.1 Flash 1017\", matching the checkpoint Artificial Analysis evaluated, while the Go docs privacy table still prints the short name; the earlier note that the Go checkpoint was unconfirmed is withdrawn. The display label is the only official evidence of the served checkpoint and no separate official statement ties it to an API checkpoint, so the coding evaluation stays unconfirmed rather than re-scored. Token prices, monthly usage and request estimates are unchanged. Official Go workspace privacy settings govern access: the owner or admin must allow Global under Settings > Privacy > Regions for this restricted model. This access setting does not establish the upstream hosting or processing region. 2026-12-15 KST: the live Go models endpoint now returns this offering as \"DeepSeek V4.1 Flash 1214\" (canonical deepseek/deepseek-v4.1-flash-1214, release_date 2026-12-14, described as the December 14 update with improved long-horizon agentic tasks, computer use and project building), while the Go landing limits table still prints \"DeepSeek V4.1 Flash 1017\", the Go docs privacy table prints the short name, and the Console offering still lists deepseek-v4.1-flash on canonical 1017. Token prices (0.15 / 0.60 / 0.003 off-peak, 0.30 / 1.20 / 0.006 peak), the $100 Go monthly limit, the 43,300 estimated requests per 5 hours and the 1M context are unchanged. The row keeps the landing-table name and the 1017-versus-1214 label gap is recorded instead of resolved. Artificial Analysis publishes no 1214 page (404 on 2026-12-15), so the coding evaluation stays checkpoint_unconfirmed and Value stays excluded. 2026-12-16 KST: the Go landing limits, pricing and privacy tabs now print \"DeepSeek V4.1 Flash 1214\" for this offering, matching the live Go models endpoint, so the 1017-versus-1214 label gap recorded on 2026-12-15 is resolved; the Go docs privacy table still prints the short name. The rendered Go landing model list (32 models), its tabs and the live Go endpoint now also list a separate faster variant, deepseek-v4.1-flash-fast (\"DeepSeek V4.1 Flash 1214 Fast\"), which is tracked as its own Go row. Token prices (0.15 / 0.60 / 0.003 off-peak, 0.30 / 1.20 / 0.006 peak), the $100 Go monthly limit, the 43,300 estimated requests per 5 hours and the 1M context are unchanged. Artificial Analysis still publishes no 1214 page (404 on 2026-12-16), so the coding evaluation stays checkpoint_unconfirmed and Value stays excluded.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
@@ -1165,7 +1165,7 @@
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "cached_write": null,
       "coding_evaluation": {
         "status": "checkpoint_unconfirmed",
@@ -1178,6 +1178,68 @@
           "benchmark": "Terminal-Bench 4.0",
           "evidence_type": "independent"
         }
+      }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash Fast",
+      "model_id": "deepseek-v4.1-flash-fast",
+      "selection_id": "opencode-go/deepseek-v4.1-flash-fast",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "DeepSeek",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0.3,
+      "output_price": 1.2,
+      "cached_input": 0.006,
+      "peak_input_price": 0.6,
+      "peak_output_price": 2.4,
+      "peak_cached_input": 0.012,
+      "context": "1,000,000 (live Go endpoint; max output 384,000)",
+      "reasoning": true,
+      "reasoning_effort": "low, high, max (Go endpoint capability list)",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days (ZDR valid through 2026-12-31)",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "High",
+      "positioning": [],
+      "notes": "Added 2026-12-16 KST: the official Go model list (the rendered Go landing, 32 models) and the live Go models endpoint both serve deepseek-v4.1-flash-fast (\"DeepSeek V4.1 Flash 1214 Fast\", canonical deepseek/deepseek-v4.1-flash-1214, release 2026-12-15, described as the December 14 update of DeepSeek V4.1 Flash) at $0.30 input / $1.20 output / $0.006 cached read per 1M tokens off-peak, with Peak hours on weekdays 01:00-04:00 and 06:00-10:00 UTC priced at $0.60 / $2.40 / $0.012. The rendered Go landing limits table publishes 4,300 (Go) / 17,200 (Go Plus) estimated requests per 5 hours and $20 (Go) / $80 (Go Plus) monthly usage, and the live endpoint returns monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams). Open weights, text and image input, context 1,000,000 with max output 384,000, reasoning effort low/high/max with toggle, implicit caching. Privacy: the rendered Go landing privacy tab shows No training and 0 days retention, matching the live endpoint's training=false and zdr=true flags; the DeepSeek zero-retention agreement is renewed monthly and valid through 2026-12-31. The Go docs privacy table still has 31 data rows and does not list this row, while the rendered landing and the live endpoint do; the docs gap is recorded rather than resolved. Upstream routing, hosting region and cross-border transfer are not established. Artificial Analysis publishes no page for the 1214 or Fast variant (404 on 2026-12-16), so the row is unscored and excluded from Coding/Value rather than scored low.",
+      "sources": [
+        "https://opencode.ai/docs/console/go/",
+        "https://opencode.ai/go",
+        "https://opencode.ai/inference/go/v1/models"
+      ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "price_tiers": [
+        {
+          "label": "DeepSeek V4.1 Flash Fast (Off-Peak)",
+          "input_price": 0.3,
+          "output_price": 1.2,
+          "cached_input": 0.006,
+          "cached_write": null
+        },
+        {
+          "label": "DeepSeek V4.1 Flash Fast (Peak)",
+          "input_price": 0.6,
+          "output_price": 2.4,
+          "cached_input": 0.012,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/console/go/",
+      "checked_at": "2026-12-16",
+      "cached_write": null,
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "Artificial Analysis에 1214 또는 Fast 변형 페이지가 없습니다(2026-12-16 404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-16",
+        "sources_tried": [
+          "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-fast",
+          "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214"
+        ]
       }
     },
     {
