@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-19",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1575,7 +1575,7 @@
       "input_price": 0,
       "output_price": 0,
       "cached_input": 0,
-      "context": "262,144 (live Go endpoint; max output 131,072)",
+      "context": "1,048,576 (live Go endpoint; max output 131,072)",
       "reasoning": null,
       "benchmark": "N/A",
       "training": "May Train",
@@ -1587,7 +1587,7 @@
       "value_grade": "N/A",
       "privacy_risk": "High",
       "positioning": [],
-      "notes": "Added on 2026-11-04 after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table and the live Go models endpoint all listed iceman-contributor-free. Official Go tables: free input, output and cached read; unlimited requests for a limited time; training Yes (free access is offered in exchange for permission to use prompts and completions to improve the model); retention Not ZDR. Developer, provider, context, reasoning, benchmark, hosting, data region and promotion end date are not published. Free is not treated as unlimited usage and this row is excluded from Coding/Value. 2026-12-03 KST: the live Go models endpoint reports a 262,144 token context and 131,072 max output for iceman-contributor-free, so the previous 'Unknown' context is replaced; the endpoint still exposes no reasoning-effort metadata, so reasoning stays null. Free terms, training and retention are unchanged.",
+      "notes": "Added on 2026-11-04 after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table and the live Go models endpoint all listed iceman-contributor-free. Official Go tables: free input, output and cached read; unlimited requests for a limited time; training Yes (free access is offered in exchange for permission to use prompts and completions to improve the model); retention Not ZDR. Developer, provider, context, reasoning, benchmark, hosting, data region and promotion end date are not published. Free is not treated as unlimited usage and this row is excluded from Coding/Value. 2026-12-03 KST: the live Go models endpoint reports a 262,144 token context and 131,072 max output for iceman-contributor-free, so the previous 'Unknown' context is replaced; the endpoint still exposes no reasoning-effort metadata, so reasoning stays null. Free terms, training and retention are unchanged. 2026-12-19 KST: the live Go models endpoint now reports a 1,048,576-token context (917,504 input) with the same 131,072 max output for iceman-contributor-free, so the 262,144 context recorded on 2026-12-03 is replaced; training (May Train), Not ZDR retention, free terms and the absence of reasoning metadata are unchanged.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/#privacy",
         "https://opencode.ai/v2/docs/console/go/#usage-limits",
@@ -1603,7 +1603,7 @@
         }
       ],
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-19",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
@@ -1622,7 +1622,7 @@
       "output_price": 0.6,
       "cached_input": 0.015,
       "cached_write": null,
-      "context": "1,000,000 (native model; Go limit unverified)",
+      "context": "1,000,000 (live Go endpoint; max output 524,288)",
       "reasoning": true,
       "benchmark": "AA Terminal-Bench 4.0 reference: MiniMax-M3.1-Flash 25.8% (published rounded chart). Evaluated checkpoint/effort and exact cohort mapping remain unverified; excluded from Coding/Value.",
       "training": "No Training",
@@ -1634,7 +1634,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Current official Go model, price, endpoint, request and privacy tables list the paid MiniMax M3.1 Flash offering. The previous free ID is absent; a permanent retirement date is not established. Native model capabilities are not a verification of Go checkpoint, effort exposure, routing or region.",
+      "notes": "Current official Go model, price, endpoint, request and privacy tables list the paid MiniMax M3.1 Flash offering. The previous free ID is absent; a permanent retirement date is not established. Native model capabilities are not a verification of Go checkpoint, effort exposure, routing or region. 2026-12-19 KST: the live Go models endpoint returns a limit block for minimax-m3.1-flash (context 1,000,000, output 524,288), so the previous 'Go limit unverified' context label is replaced by the live Go endpoint limit; token prices, monthly usage 20/80/25 and privacy are unchanged.",
       "source": "https://opencode.ai/v2/docs/console/go/",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/",
@@ -1642,7 +1642,7 @@
         "https://platform.minimax.io/docs/guides/text-generation",
         "https://artificialanalysis.ai/models/minimax-m3-1-flash"
       ],
-      "checked_at": "2026-10-23",
+      "checked_at": "2026-12-19",
       "price_tiers": [
         {
           "label": "MiniMax M3.1 Flash",
