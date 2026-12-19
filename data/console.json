@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "schema_version": 1,
   "scope": "Official OpenCode Console (Zen) endpoint/pricing catalog only; arbitrary third-party provider catalogs excluded.",
   "sources": [
@@ -2445,6 +2445,50 @@
       ]
     },
     {
+      "offering_id": "console:glm-5.3-fast",
+      "offering": "console-payg",
+      "model": "GLM 5.3 Fast",
+      "model_id": "glm-5.3-fast",
+      "selection_id": "opencode/glm-5.3-fast",
+      "endpoint": "https://opencode.ai/inference/openai/v1/chat/completions",
+      "developer": "Z.ai",
+      "provider": "Undisclosed",
+      "input_price": 2.8,
+      "output_price": 8.8,
+      "cached_input": 0.52,
+      "cached_write": null,
+      "context": "1,000,000 (public models endpoint; max output 131,072)",
+      "reasoning": true,
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "hosting": "US / EU (Console-wide official policy; exact region undisclosed)",
+      "china_transfer": "No evidence",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "source": "https://opencode.ai/v2/docs/console/models/",
+      "checked_at": "2026-12-20",
+      "notes": "Added 2026-12-20 KST: the official Console endpoint table, the pricing table and the live public Console models endpoint all list glm-5.3-fast at $2.80 input / $8.80 output / $0.52 cached read per 1M tokens with no cached-write price or discount entry. The pricing table states this fast version is temporary and only available for a limited time and publishes no end date, so promotion_end stays null. Native metadata from the live endpoint: canonical zhipuai/glm-5.3, type chat, release 2026-12-19, context 1,000,000, max output 131,072, text input, reasoning effort low/high/max, tool calling and structured output. Z.ai is not among the named training or retention exceptions, so the Console-wide no-training, zero-retention and US/EU hosting statements apply; the exact upstream routing and processing region are undisclosed. This is a separate Console pay-as-you-go offering from the GLM 5.3 row and is not listed in the Go model list, Go price/limit tables or the live Go endpoint, so no Go quota, Go ZDR term or Go routing is applied. No coding benchmark for this endpoint is verified, so it is excluded from Coding/Value rather than scored low.",
+      "limits": "Pay-as-you-go credits; workspace/member budgets are configurable, not included Go quota.",
+      "promotion": "Temporary fast endpoint; limited time, no published end date",
+      "promotion_end": null,
+      "price_tiers": [
+        {
+          "label": "GLM 5.3 Fast",
+          "input_price": 2.8,
+          "output_price": 8.8,
+          "cached_input": 0.52,
+          "cached_write": null
+        }
+      ],
+      "sources": [
+        "https://opencode.ai/v2/docs/console/models/",
+        "https://opencode.ai/inference/v1/models"
+      ]
+    },
+    {
       "offering_id": "console:kimi-k2.6",
       "offering": "console-payg",
       "model": "Kimi K2.6",
@@ -2522,6 +2566,50 @@
           "cached_input": 0.2,
           "cached_write": 2
         }
+      ]
+    },
+    {
+      "offering_id": "console:kimi-k3.1-pro-fast",
+      "offering": "console-payg",
+      "model": "Kimi K3.1 Pro Fast",
+      "model_id": "kimi-k3.1-pro-fast",
+      "selection_id": "opencode/kimi-k3.1-pro-fast",
+      "endpoint": "https://opencode.ai/inference/openai/v1/chat/completions",
+      "developer": "Moonshot AI",
+      "provider": "Undisclosed",
+      "input_price": 4,
+      "output_price": 20,
+      "cached_input": 0.4,
+      "cached_write": 4,
+      "context": "1,048,576 (public models endpoint; max output 1,048,576)",
+      "reasoning": true,
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "hosting": "US / EU (Console-wide official policy; exact region undisclosed)",
+      "china_transfer": "No evidence",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "source": "https://opencode.ai/v2/docs/console/models/",
+      "checked_at": "2026-12-20",
+      "notes": "Added 2026-12-20 KST: the official Console endpoint table, the pricing table and the live public Console models endpoint all list kimi-k3.1-pro-fast at $4.00 input / $20.00 output / $0.40 cached read / $4.00 cached write per 1M tokens with no discount entry. The pricing table states this fast version is temporary and only available for a limited time and publishes no end date, so promotion_end stays null. Native metadata from the live endpoint: canonical moonshotai/kimi-k3.1-pro, type chat, release 2026-12-19, context 1,048,576, max output 1,048,576, text/image/video input, always-on reasoning with default effort max (low/high/max), tool calling and structured output. Moonshot AI is not among the named training or retention exceptions, so the Console-wide no-training, zero-retention and US/EU hosting statements apply; the exact upstream routing and processing region are undisclosed. This is a separate Console pay-as-you-go offering from the Kimi K3.1 Pro row and is not listed in the Go model list, Go price/limit tables or the live Go endpoint, so no Go quota, Go ZDR term or Go routing is applied. No coding benchmark for this endpoint is verified, so it is excluded from Coding/Value rather than scored low.",
+      "limits": "Pay-as-you-go credits; workspace/member budgets are configurable, not included Go quota.",
+      "promotion": "Temporary fast endpoint; limited time, no published end date",
+      "promotion_end": null,
+      "price_tiers": [
+        {
+          "label": "Kimi K3.1 Pro Fast",
+          "input_price": 4,
+          "output_price": 20,
+          "cached_input": 0.4,
+          "cached_write": 4
+        }
+      ],
+      "sources": [
+        "https://opencode.ai/v2/docs/console/models/",
+        "https://opencode.ai/inference/v1/models"
       ]
     },
     {
