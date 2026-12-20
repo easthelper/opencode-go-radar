@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1956,6 +1956,102 @@
         "reason": "AA 모델 페이지(artificialanalysis.ai/models/muse-ember-1-1)는 있으나, AA가 2026-12-08에 지수 기준을 Terminal-Bench 4.1로 교체하고 4.0을 deprecated 처리해 이 대시보드의 TB 4.0 코호트 점수가 없습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
         "checked_at": "2026-12-10",
         "source": "https://artificialanalysis.ai/models/muse-ember-1-1"
+      }
+    },
+    {
+      "model": "GLM-5.3 Fast",
+      "model_id": "glm-5.3-fast",
+      "selection_id": "opencode-go/glm-5.3-fast",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "Z.ai",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 2.8,
+      "output_price": 8.8,
+      "cached_input": 0.52,
+      "cached_write": null,
+      "context": "1,000,000 (live Go endpoint; max output 131,072)",
+      "reasoning": true,
+      "reasoning_effort": "low, high, max (Go endpoint capability list)",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "Added 2026-12-21 KST from the live Go models endpoint: glm-5.3-fast (Go name \"GLM-5.3 Fast\", canonical zhipuai/glm-5.3, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $2.80 input / $8.80 output / $0.52 cached read per 1M tokens with no cached-write price, context 1,000,000, max output 131,072, text input, reasoning effort low/high/max, tool calling, structured output and implicit caching. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. The Console docs list a separate pay-as-you-go GLM 5.3 Fast row at the same token prices and label that fast endpoint temporary and limited-time with no end date; no Go promotion end date is published and no Console term is copied into this Go row. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.",
+      "sources": [
+        "https://opencode.ai/v2/docs/console/go/",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://opencode.ai/console/go"
+      ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "checked_at": "2026-12-21",
+      "price_tiers": [
+        {
+          "label": "GLM-5.3 Fast",
+          "input_price": 2.8,
+          "output_price": 8.8,
+          "cached_input": 0.52,
+          "cached_write": null
+        }
+      ],
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "2026-12-20 공개된 GLM-5.3 Fast 체크포인트의 Artificial Analysis Terminal-Bench 4.0 결과를 확인하지 못했습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-21"
+      }
+    },
+    {
+      "model": "Kimi K3.1 Pro Fast",
+      "model_id": "kimi-k3.1-pro-fast",
+      "selection_id": "opencode-go/kimi-k3.1-pro-fast",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "Moonshot AI",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 4,
+      "output_price": 20,
+      "cached_input": 0.4,
+      "cached_write": 4,
+      "context": "1,048,576 (live Go endpoint; max output 1,048,576)",
+      "reasoning": true,
+      "reasoning_effort": "low, high, max (default max; Go endpoint capability list)",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "Added 2026-12-21 KST from the live Go models endpoint: kimi-k3.1-pro-fast (Go name \"Kimi K3.1 Pro Fast\", canonical moonshotai/kimi-k3.1-pro, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $4.00 input / $20.00 output / $0.40 cached read / $4.00 cached write per 1M tokens, context 1,048,576, max output 1,048,576, text/image/video input, always-on reasoning with effort low/high/max and default max, tool calling and strict tools. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. This row is separate from the paid Go Kimi K3.1 Pro row ($2.00 input / $10.00 output) and from the Console pay-as-you-go Kimi K3.1 Pro Fast row; no Console term is copied here. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.",
+      "sources": [
+        "https://opencode.ai/v2/docs/console/go/",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://opencode.ai/console/go"
+      ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "checked_at": "2026-12-21",
+      "price_tiers": [
+        {
+          "label": "Kimi K3.1 Pro Fast",
+          "input_price": 4,
+          "output_price": 20,
+          "cached_input": 0.4,
+          "cached_write": 4
+        }
+      ],
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "2026-12-20 공개된 Kimi K3.1 Pro Fast 체크포인트의 Artificial Analysis Terminal-Bench 4.0 결과를 확인하지 못했습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-21"
       }
     }
   ],
