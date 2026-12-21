@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1495,7 +1495,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "2026-12-01 KST: Step 5 replaces Step 5 Preview in Go. The Go docs privacy table, the Go landing limits/pricing table (badged New) and the live Go models endpoint (step-5, release 2026-11-30) all publish 'Step 5', while 'Step 5 Preview' is gone from all three, so the row is re-identified rather than kept as a second model. Token prices (1.00 input / 2.70 output / 0.10 cached read per 1M), the $15 Go monthly limit and the 426 estimated requests per 5 hours are unchanged from the Preview row. Artificial Analysis evaluates the retail Step 5 separately (released 2026-11-30) but publishes no Terminal-Bench 4.0 result for it, so the earlier Step 5 Preview score is not carried over; AA now marks Terminal-Bench 4.0 as legacy in favour of 4.1. Upstream routing, hosting region and cross-border transfer are not established. Retention 0 days and no training per the Go privacy table. 2026-12-08 KST: the Go landing page now badges Step 5 'Limited time' and publishes a higher allowance ($60 Go / $180 Go Plus monthly, 1,700 / 5,110 estimated requests per 5 hours), and the live Go models endpoint returns monthly_usage 60 / 180 for the same model; token prices and the 1M context are unchanged. No end date is published for the higher limits.",
+      "notes": "2026-12-01 KST: Step 5 replaces Step 5 Preview in Go. The Go docs privacy table, the Go landing limits/pricing table (badged New) and the live Go models endpoint (step-5, release 2026-11-30) all publish 'Step 5', while 'Step 5 Preview' is gone from all three, so the row is re-identified rather than kept as a second model. Token prices (1.00 input / 2.70 output / 0.10 cached read per 1M), the $15 Go monthly limit and the 426 estimated requests per 5 hours are unchanged from the Preview row. Artificial Analysis evaluates the retail Step 5 separately (released 2026-11-30) but publishes no Terminal-Bench 4.0 result for it, so the earlier Step 5 Preview score is not carried over; AA now marks Terminal-Bench 4.0 as legacy in favour of 4.1. Upstream routing, hosting region and cross-border transfer are not established. Retention 0 days and no training per the Go privacy table. 2026-12-08 KST: the Go landing page now badges Step 5 'Limited time' and publishes a higher allowance ($60 Go / $180 Go Plus monthly, 1,700 / 5,110 estimated requests per 5 hours), and the live Go models endpoint returns monthly_usage 60 / 180 for the same model; token prices and the 1M context are unchanged. No end date is published for the higher limits. 2026-12-22 KST: the Go landing limits table no longer badges Step 5 'Limited Time' and again shows the base $15 Go / $60 Go Plus monthly allowance with 426 / 1,700 estimated requests per 5 hours, and the live Go models endpoint returns monthly_usage 15 / 60 / 20, so the limited-time higher allowance recorded on 2026-12-08 has ended; token prices (1.00 / 2.70 / 0.10 per 1M) and the 1M context are unchanged, and no end date was ever published.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/go",
@@ -1514,7 +1514,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-22",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",

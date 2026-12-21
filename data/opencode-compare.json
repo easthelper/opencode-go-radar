@@ -4892,6 +4892,20 @@
       "selection_id": "opencode-go/muse-ember-1.1",
       "evidence": "https://opencode.ai/inference/go/v1/models",
       "note": "2026-12-17 유료 Go 행으로 추가(무료 muse-ember-1.1-free 행은 공식 목록에서 제거됨). Go endpoint는 canonical meta/muse-ember-1.1을 표기하지만, 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 이 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "go:GLM-5.3 Fast": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/glm-5.3-fast",
+      "evidence": "https://opencode.ai/inference/go/v1/models",
+      "note": "2026-12-22 동기화: 2026-12-21 Go endpoint에 추가된 glm-5.3-fast 행이 비교표에 빠져 있어 추가함. Go endpoint는 glm-5.3-fast 체크포인트를 서빙하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "go:Kimi K3.1 Pro Fast": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/kimi-k3.1-pro-fast",
+      "evidence": "https://opencode.ai/inference/go/v1/models",
+      "note": "2026-12-22 동기화: 2026-12-21 Go endpoint에 추가된 kimi-k3.1-pro-fast 행이 비교표에 빠져 있어 추가함. Go endpoint는 kimi-k3.1-pro-fast 체크포인트를 서빙하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
     }
   }
 }
