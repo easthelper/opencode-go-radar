@@ -15,7 +15,7 @@ setTimeout(async()=>{
  const unknown=rows.find(m=>m.model==='Big Pickle');assert.equal(api.score(unknown,'coding'),null);assert.ok(api.details(unknown).includes('N/A'));
  const payg=rows.find(m=>m.offering==='console-payg');assert.ok(api.details(payg).includes('PAYG'));
  const measured=rows.find(m=>api.score(m,'coding')!==null);assert.ok(api.details(measured).includes('원점수와 평가 조건'));assert.ok(api.details(measured).includes('정답률이 아닙니다'));
- const contributor=rows.find(m=>m.model==='Muse Spark 1.3 Contributor');assert.ok(!api.details(contributor).includes('카탈로그 기준 가격'));
+ const contributor=rows.find(m=>m.model==='Iceman Contributor Free');assert.ok(!api.details(contributor).includes('카탈로그 기준 가격'));
  for(const direction of [1,-1]){api.view.sortKey='coding';api.view.sortDir=direction;let missing=false;for(const row of api.ordered(api.view.rows)){if(api.score(row,'coding')===null)missing=true;else assert.ok(!missing);}}
  api.render([]);assert.ok(el('#oc-models').innerHTML.includes('현재 필터에 맞는 모델이 없습니다'));
  api.render([measured]);assert.ok(el('#oc-count').textContent.startsWith('1 offerings'));

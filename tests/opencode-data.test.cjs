@@ -14,7 +14,7 @@ for(const name of ['jev-1.13-free','big-pickle'])assert.equal(d.offerings['conso
 assert.equal(d.offerings['console:flint-v1.1-free'].catalog_id,null);
 assert.equal(d.offerings['go:Beam Contributor'].catalog_id,'reflection/beam-1.0-501b-a23b');
 assert.equal(d.offerings['go:Gemini 4 Argon'].status,'canonical');
-assert.equal(d.offerings['go:Muse Spark 1.3 Contributor'].status,'canonical');
+assert.equal(d.offerings['go:Kimi K3'].status,'canonical');
 assert.equal(d.offerings['go:DeepSeek V4 Pro'].status,'canonical');
 const fixtures={'deepseek/deepseek-v4.1-flash':[100,100,72,81,33,92],'meta/muse-spark-1.3':[100,90,30,92,83,100],'zhipuai/glm-5.3-flash':[56,35,72,81,67,0]};
 for(const[id,expected]of Object.entries(fixtures))assert.deepEqual(d.axis_keys.map(k=>Math.round(d.models[id].axes[k].source_value)),expected);

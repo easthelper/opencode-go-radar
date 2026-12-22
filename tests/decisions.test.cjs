@@ -19,7 +19,7 @@ setTimeout(()=>{
  assert.ok(d.tokens_include.includes('cached'));
  const ids=new Set(run('state.rows.map(m=>m.offering_id)'));
  for(const m of d.models){assert.equal(m.mapping_status,'family_reference_only');for(const id of m.candidate_offering_ids)assert.ok(ids.has(id),id);assert.ok(!('monthly_usage_usd' in m));}
- assert.deepEqual(d.models.find(m=>m.telemetry_id==='muse-spark-1.3-contributor').candidate_offering_ids,['go:Muse Spark 1.3 Contributor']);
+ assert.deepEqual(d.models.find(m=>m.telemetry_id==='muse-spark-1.3-contributor').candidate_offering_ids,[]);
  assert.equal(run('popularityCandidates({mapping_status:"unknown",candidate_offering_ids:["go:GLM-5.3"]}).length'),0);
  assert.ok(el('#popularity-list').innerHTML.includes('97T'));assert.ok(el('#popularity-meta').textContent.includes('UTC'));
  el('#popularity-axis').value='users';el('#popularity-axis').listeners.change();assert.ok(el('#popularity-list').innerHTML.indexOf('MiMo-V2.6-Flash')<el('#popularity-list').innerHTML.indexOf('MiniMax-M3.1-Flash'));

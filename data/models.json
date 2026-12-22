@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -785,103 +785,6 @@
         "harness": "mini-swe-agent",
         "metric": "pass@1 averaged over 3 repeats",
         "reason": "AA 독립 원모델 평가. OpenCode Go endpoint 실측 아님. 동일 taskset/harness이지만 모델별 effort·토큰 사용량은 다를 수 있음."
-      }
-    },
-    {
-      "model": "Muse Spark 1.3 Contributor",
-      "developer": "Meta",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0.1,
-      "output_price": 0.2,
-      "cached_input": 0.002,
-      "context": "1M",
-      "reasoning": true,
-      "benchmark": "N/A (standard-model max-effort benchmarks do not apply to Contributor)",
-      "training": "May Train",
-      "retention": "Not ZDR",
-      "chinese_model": false,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "High",
-      "positioning": [
-        "성능 우선",
-        "저가 서브에이전트"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Meta explicitly excludes max effort from muse-spark-1.3-contributor. The 75.4 DeepSWE and 88.8 TB2.1 scores are standard Muse Spark 1.3 max results, not Contributor scores. DeepSWE used mini-SWE; TB2.1 used native coding harnesses. Avoid confidential code: Go permits training and is not ZDR. Go permits training on prompts/completions and is not ZDR; avoid confidential source code. Go availability is limited to regions permitted by Meta Geographic Use Policy; this is an access restriction, not evidence of processing location. Official Go workspace privacy settings govern access: the owner or admin must enable paid endpoints that train on request data for this restricted model. This access setting does not establish the upstream hosting or processing region. 2026-12-17 KST: the live Go models endpoint no longer serves muse-spark-1.3-contributor, and the Go docs privacy table and workspace-privacy list no longer include this Contributor row; the rendered Go landing limits table (31 models) still lists it with 45,300 (Go) / 90,600 (Go Plus) estimated requests per 5 hours and a $60 (Go) / $120 (Go Plus) monthly limit. The row stays in the active list because the official landing table still offers it, with the landing-versus-docs/API gap recorded; token prices, training and retention values are unchanged from the last official statement.",
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://dev.meta.ai/products/meta-model-api",
-        "https://dev.meta.ai/docs/reasoning",
-        "https://ai.developer.meta.com/legal/geographic-use-policy"
-      ],
-      "reasoning_effort": "minimal, low, medium, high, xhigh; max unavailable for Contributor; none unsupported (native API)",
-      "capability_source": "https://dev.meta.ai/products/meta-model-api",
-      "price_tiers": [
-        {
-          "label": "Muse Spark 1.3 Contributor",
-          "input_price": 0.1,
-          "output_price": 0.2,
-          "cached_input": 0.002,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-17",
-      "cached_write": null,
-      "coding_evaluation": {
-        "status": "unavailable",
-        "reason": "Contributor 제공형의 동일 평가가 없습니다. 표준 모델 점수를 복사하지 않습니다.",
-        "checked_at": "2026-10-19"
-      }
-    },
-    {
-      "model": "Muse Spark 1.2 Contributor",
-      "developer": "Meta",
-      "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0.1,
-      "output_price": 0.2,
-      "cached_input": 0.002,
-      "context": "1M",
-      "reasoning": true,
-      "benchmark": "N/A",
-      "training": "May Train",
-      "retention": "Not ZDR",
-      "chinese_model": false,
-      "hosting": "Unknown (Go hosting region undisclosed)",
-      "china_transfer": "Unknown",
-      "coding_grade": "N/A",
-      "value_grade": "N/A",
-      "privacy_risk": "High",
-      "positioning": [
-        "저가 서브에이전트"
-      ],
-      "notes": "Go training/retention verified in official privacy table. Upstream routing, hosting region and cross-border transfer are not established. Context/reasoning are native developer model specifications; Go limits and effort exposure are unverified. Contributor data may train future Meta models. No Contributor-specific coding score verified. Go permits training on prompts/completions and is not ZDR; avoid confidential source code. Go availability is limited to regions permitted by Meta Geographic Use Policy; this is an access restriction, not evidence of processing location. Official Go workspace privacy settings govern access: the owner or admin must enable paid endpoints that train on request data for this restricted model. This access setting does not establish the upstream hosting or processing region. 2026-12-17 KST: the live Go models endpoint no longer serves muse-spark-1.2-contributor, and the Go docs privacy table and workspace-privacy list no longer include this Contributor row; the rendered Go landing limits table (31 models) still lists it with 45,300 (Go) / 90,600 (Go Plus) estimated requests per 5 hours and a $60 (Go) / $120 (Go Plus) monthly limit. The row stays in the active list because the official landing table still offers it, with the landing-versus-docs/API gap recorded; token prices, training and retention values are unchanged from the last official statement.",
-      "sources": [
-        "https://opencode.ai/v2/docs/console/go/#privacy",
-        "https://dev.meta.ai/products/meta-model-api",
-        "https://dev.meta.ai/docs/reasoning",
-        "https://ai.developer.meta.com/legal/geographic-use-policy"
-      ],
-      "reasoning_effort": "minimal, low, medium, high, xhigh; none unsupported (native API)",
-      "capability_source": "https://dev.meta.ai/products/meta-model-api",
-      "price_tiers": [
-        {
-          "label": "Muse Spark 1.2 Contributor",
-          "input_price": 0.1,
-          "output_price": 0.2,
-          "cached_input": 0.002,
-          "cached_write": null
-        }
-      ],
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-17",
-      "cached_write": null,
-      "coding_evaluation": {
-        "status": "unavailable",
-        "reason": "Contributor 제공형의 동일 평가가 없습니다. 표준 모델 점수를 복사하지 않습니다.",
-        "checked_at": "2026-10-19"
       }
     },
     {
@@ -2052,6 +1955,56 @@
         "status": "unavailable",
         "reason": "2026-12-20 공개된 Kimi K3.1 Pro Fast 체크포인트의 Artificial Analysis Terminal-Bench 4.0 결과를 확인하지 못했습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
         "checked_at": "2026-12-21"
+      }
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "model_id": "kimi-k3.2-flash",
+      "selection_id": "opencode-go/kimi-k3.2-flash",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+      "developer": "Moonshot AI",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0.3,
+      "output_price": 1.2,
+      "cached_input": 0.006,
+      "cached_write": 0.3,
+      "context": "1,048,576 (live Go endpoint; max output 1,048,576)",
+      "reasoning": true,
+      "reasoning_effort": "low, high, max (default high; Go endpoint capability list)",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "0 days",
+      "chinese_model": true,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "Added 2026-12-23 KST from official sources: the rendered Go landing limits table (33 models, badged New, announcement banner \"Kimi K3.2 Flash is now available in Go\"), the Go docs privacy table and the live Go models endpoint all list kimi-k3.2-flash (Go name \"Kimi K3.2 Flash\", canonical moonshotai/kimi-k3.2-flash, release 2026-12-22, closed weights, text/image/video input). Official Go prices: $0.30 input / $1.20 output / $0.006 cached read / $0.30 cached write per 1M tokens; context 1,048,576 with max output 1,048,576; always-on reasoning with effort low/high/max and default high. The live endpoint returns go.monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams), training=false, zdr=true, limited_regions=false, matching the landing table's $15 (Go) / $60 (Go Plus) monthly limit and 2,650 (Go) / 10,600 (Go Plus) estimated requests per 5 hours; the Go docs privacy table lists 0 days retention. This is a Go subscription row only: no Console pay-as-you-go or free term is copied into it. Artificial Analysis has a kimi-k3-2-flash page, but its published figure is Terminal-Bench 4.1 (57.1%) on the new AA index; this dataset's Coding cohort is Terminal-Bench 4.0 (mini-swe-agent, 66x3), and no Terminal-Bench 4.0 result for this checkpoint is verified, so the row stays unscored and excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.",
+      "sources": [
+        "https://opencode.ai/docs/console/go/",
+        "https://opencode.ai/inference/go/v1/models",
+        "https://opencode.ai/console/go",
+        "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+      ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/docs/console/go/",
+      "checked_at": "2026-12-23",
+      "price_tiers": [
+        {
+          "label": "Kimi K3.2 Flash",
+          "input_price": 0.3,
+          "output_price": 1.2,
+          "cached_input": 0.006,
+          "cached_write": 0.3
+        }
+      ],
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "2026-12-22 공개된 Kimi K3.2 Flash 체크포인트는 Artificial Analysis에 Terminal-Bench 4.1 결과(57.1%)만 있고, 이 데이터셋의 Coding 코호트인 Terminal-Bench 4.0 결과는 확인되지 않습니다. 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "source": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "checked_at": "2026-12-23"
       }
     }
   ],

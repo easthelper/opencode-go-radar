@@ -4648,20 +4648,6 @@
       "evidence": "https://models.opencode.ai/api.json",
       "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
     },
-    "go:Muse Spark 1.3 Contributor": {
-      "catalog_id": "meta/muse-spark-1.3",
-      "status": "canonical",
-      "selection_id": "opencode-go/muse-spark-1.3-contributor",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
-    "go:Muse Spark 1.2 Contributor": {
-      "catalog_id": "meta/muse-spark-1.2",
-      "status": "canonical",
-      "selection_id": "opencode-go/muse-spark-1.2-contributor",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "공식 canonical_model_id 대응. 원모델 참고 평가이며 이 제공 endpoint의 실측이 아닙니다."
-    },
     "go:Qwen3.8 Max": {
       "catalog_id": "alibaba/qwen3.8-max",
       "status": "canonical",
@@ -4906,6 +4892,13 @@
       "selection_id": "opencode-go/kimi-k3.1-pro-fast",
       "evidence": "https://opencode.ai/inference/go/v1/models",
       "note": "2026-12-22 동기화: 2026-12-21 Go endpoint에 추가된 kimi-k3.1-pro-fast 행이 비교표에 빠져 있어 추가함. Go endpoint는 kimi-k3.1-pro-fast 체크포인트를 서빙하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "go:Kimi K3.2 Flash": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/kimi-k3.2-flash",
+      "evidence": "https://opencode.ai/inference/go/v1/models",
+      "note": "2026-12-23 동기화: Go landing 한도 표(33개)·Go docs privacy 표·Go models endpoint가 모두 kimi-k3.2-flash(정식 이름 Kimi K3.2 Flash, release 2026-12-22)를 게시하므로 행을 추가함. Go endpoint canonical_id는 moonshotai/kimi-k3.2-flash이지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
     }
   }
 }
