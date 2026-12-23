@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1762,21 +1762,21 @@
       }
     },
     {
-      "model": "SubQ Savant 1.4 Free",
-      "model_id": "subq-savant-1.4-free",
-      "selection_id": "opencode-go/subq-savant-1.4-free",
+      "model": "SubQ Savant 1.4",
+      "model_id": "subq-savant-1.4",
+      "selection_id": "opencode-go/subq-savant-1.4",
       "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
       "developer": "Subquadratic",
       "provider": "Unknown (Go upstream routing undisclosed)",
-      "input_price": 0,
-      "output_price": 0,
-      "cached_input": 0,
+      "input_price": 0.1,
+      "output_price": 0.5,
+      "cached_input": 0.01,
       "context": "4,194,304 (live Go endpoint; max output 4,194,304)",
       "reasoning": true,
       "reasoning_effort": "low, high (default), max; Go exposure per live endpoint",
       "benchmark": "N/A",
       "training": "No Training",
-      "retention": "Not ZDR (requests retained and may be reviewed by the provider to detect misuse; duration undisclosed)",
+      "retention": "30 days (safety-flagged content may be kept longer)",
       "chinese_model": null,
       "hosting": "Unknown (Go hosting region undisclosed)",
       "china_transfer": "Unknown",
@@ -1784,30 +1784,83 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Added 2026-12-07 KST: the official Go landing (32 included models), the Go privacy table and the live Go models endpoint all list subq-savant-1.4-free on Go, Go Plus and Go Teams at Free input, output and cached read with Unlimited requests. The Go privacy table marks it Not ZDR, and the Go footnote says it is free for a limited time with no published end date. Official training term: not used to train models, but requests are retained and may be reviewed by the provider to detect misuse, so training is No Training while retention is not zero and its duration is not published. Google-style region gating is not indicated (limited_regions false), but upstream routing, hosting region and cross-border transfer are not established. Native metadata from the live endpoint: canonical subquadratic/subq-savant-1.4, beta, closed weights, text/image/PDF input, 4,194,304 context and max output, reasoning effort low/high/max with high as default, tool calling, structured output, implicit caching; the Responses API is the recommended path. Free is not treated as unlimited usage and this row is excluded from Coding/Value. Separate from the Console free offering of the same model, which has its own daily request limit.",
+      "notes": "2026-12-24 KST: the free subq-savant-1.4-free Go row is gone, and Go now serves subq-savant-1.4 as a paid chat model. The rendered Go landing limits table (34 models) lists \"SubQ Savant 1.4\" tagged Limited regions with 7,020 (Go) / 28,100 (Go Plus) estimated requests per 5 hours and $30 (Go) / $120 (Go Plus) monthly usage; the live Go models endpoint returns the same row: canonical subquadratic/subq-savant-1.4, release 2026-12-22, beta, closed weights, text/image/PDF input, context 4,194,304 with max output 4,194,304, reasoning effort low/high/max with high as default, tool calling, structured output, implicit caching, Responses API recommended, prices $0.10 input / $0.50 output / $0.01 cached read per 1M tokens, monthly_usage 30 (Go) / 120 (Go Plus) / 35 (Go Teams), training=false, zdr=false, limited_regions=true. The Go docs privacy table now prints \"SubQ Savant 1.5 / SubQ Savant 1.4 | 30 days\" and the footnote says prompts and completions are not used to train models, data is retained for 30 days, and content flagged for safety review may be kept longer; the docs' Enable restricted models list does not name SubQ, so the exact region restriction behind the landing page's Limited regions tag is not published - recorded as a discrepancy instead of a guess. Upstream routing, hosting region and cross-border transfer are not established. No independent Terminal-Bench 4.0 evaluation is published (the Artificial Analysis model pages return 404), so this row stays unscored and excluded from Coding/Value rather than scored low. Separate from the Console free row of the same base model, which also left the Console tables on 2026-12-24 and is tracked in console.json. Go subscription row only: no Console pay-as-you-go or free term is copied into it.",
       "sources": [
-        "https://opencode.ai/docs/console/go/",
-        "https://opencode.ai/console/go",
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/go",
         "https://opencode.ai/inference/go/v1/models"
       ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
       "price_tiers": [
         {
-          "label": "SubQ Savant 1.4 Free",
-          "input_price": 0,
-          "output_price": 0,
-          "cached_input": 0,
+          "label": "SubQ Savant 1.4",
+          "input_price": 0.1,
+          "output_price": 0.5,
+          "cached_input": 0.01,
           "cached_write": null
         }
       ],
-      "source": "https://opencode.ai/docs/console/go/",
-      "checked_at": "2026-12-07",
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-24",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
         "reason": "AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
-        "checked_at": "2026-12-07",
+        "checked_at": "2026-12-24",
         "sources_tried": [
           "https://artificialanalysis.ai/models/subq-savant-1.4",
+          "https://artificialanalysis.ai/models/subq-savant"
+        ]
+      }
+    },
+    {
+      "model": "SubQ Savant 1.5",
+      "model_id": "subq-savant-1.5",
+      "selection_id": "opencode-go/subq-savant-1.5",
+      "endpoint": "https://opencode.ai/inference/go/openai/v1/responses",
+      "developer": "Subquadratic",
+      "provider": "Unknown (Go upstream routing undisclosed)",
+      "input_price": 0.1,
+      "output_price": 0.5,
+      "cached_input": 0.01,
+      "context": "4,194,304 (live Go endpoint; max output 4,194,304)",
+      "reasoning": true,
+      "reasoning_effort": "low, high (default), max; Go exposure per live endpoint",
+      "benchmark": "N/A",
+      "training": "No Training",
+      "retention": "30 days (safety-flagged content may be kept longer)",
+      "chinese_model": null,
+      "hosting": "Unknown (Go hosting region undisclosed)",
+      "china_transfer": "Unknown",
+      "coding_grade": "N/A",
+      "value_grade": "N/A",
+      "privacy_risk": "Medium",
+      "positioning": [],
+      "notes": "2026-12-24 KST: added as a paid Go chat offering. The rendered Go landing limits table (34 models, badged New) lists \"SubQ Savant 1.5\" tagged Limited regions with 7,020 (Go) / 28,100 (Go Plus) estimated requests per 5 hours and $30 (Go) / $120 (Go Plus) monthly usage; the Go docs privacy table prints \"SubQ Savant 1.5 / SubQ Savant 1.4 | 30 days\" with the no-training footnote (data retained 30 days, safety-flagged content may be kept longer); the live Go models endpoint serves subq-savant-1.5 (canonical subquadratic/subq-savant-1.5, release 2026-12-22, beta, closed weights, text/image/PDF input, context 4,194,304 with max output 4,194,304, reasoning effort low/high/max with high as default, tool calling, structured output, implicit caching, Responses API recommended) at $0.10 input / $0.50 output / $0.01 cached read per 1M tokens with monthly_usage 30 (Go) / 120 (Go Plus) / 35 (Go Teams), training=false, zdr=false, limited_regions=true. The docs' Enable restricted models list does not name SubQ, so the exact region restriction behind the landing page's Limited regions tag is not published - recorded as a discrepancy instead of a guess. Upstream routing, hosting region and cross-border transfer are not established. No independent Terminal-Bench 4.0 evaluation is published (the Artificial Analysis model pages return 404), so this row stays unscored and excluded from Coding/Value rather than scored low. Go subscription row only: no Console term is copied into it.",
+      "sources": [
+        "https://opencode.ai/docs/go/",
+        "https://opencode.ai/go",
+        "https://opencode.ai/inference/go/v1/models"
+      ],
+      "capability_source": "https://opencode.ai/inference/go/v1/models",
+      "price_tiers": [
+        {
+          "label": "SubQ Savant 1.5",
+          "input_price": 0.1,
+          "output_price": 0.5,
+          "cached_input": 0.01,
+          "cached_write": null
+        }
+      ],
+      "source": "https://opencode.ai/docs/go/",
+      "checked_at": "2026-12-24",
+      "cached_write": null,
+      "coding_evaluation": {
+        "status": "unavailable",
+        "reason": "AA 모델 페이지가 없습니다(404). 미평가이며 0점이 아니므로 Coding/Value 계산에서 제외합니다.",
+        "checked_at": "2026-12-24",
+        "sources_tried": [
+          "https://artificialanalysis.ai/models/subq-savant-1.5",
           "https://artificialanalysis.ai/models/subq-savant"
         ]
       }

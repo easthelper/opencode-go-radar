@@ -4844,13 +4844,6 @@
       "evidence": "https://opencode.ai/inference/go/v1/models",
       "note": "2026-12-04 신규 Go 모델. 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 minimax/MiniMax-M4 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
     },
-    "console:subq-savant-1.4-free": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode/subq-savant-1.4-free",
-      "evidence": "https://opencode.ai/inference/v1/models",
-      "note": "Console 무료 제공(2026-12-04 공개). Console models API는 canonical_id subquadratic/subq-savant-1.4를 발행하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 SubQ 항목이 없어 catalog_id 대응을 확정하지 않았습니다. 추정 매핑은 하지 않습니다."
-    },
     "console:muse-ember-1.1-free": {
       "catalog_id": null,
       "status": "unmapped",
@@ -4864,13 +4857,6 @@
       "selection_id": "opencode/flint-v1.1-free",
       "evidence": "https://opencode.ai/inference/v1/models",
       "note": "Console 무료 제공(Flint 40B Free에서 Flint 1.1 Free로 변경). Console models API는 canonical recursive/flint-v1.1을 발행하지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 이전 checkpoint(recursive/flint)만 있어 catalog_id 대응을 확정하지 않았습니다. 추정 매핑은 하지 않습니다."
-    },
-    "go:SubQ Savant 1.4 Free": {
-      "catalog_id": null,
-      "status": "unmapped",
-      "selection_id": "opencode-go/subq-savant-1.4-free",
-      "evidence": "https://models.opencode.ai/api.json",
-      "note": "Go endpoint는 canonical_model_id를 subquadratic/subq-savant-1.4로 표기하지만, 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 모델이 없어 catalog_id 대응을 주장하지 않습니다."
     },
     "go:Muse Ember 1.1": {
       "catalog_id": null,
@@ -4899,6 +4885,20 @@
       "selection_id": "opencode-go/kimi-k3.2-flash",
       "evidence": "https://opencode.ai/inference/go/v1/models",
       "note": "2026-12-23 동기화: Go landing 한도 표(33개)·Go docs privacy 표·Go models endpoint가 모두 kimi-k3.2-flash(정식 이름 Kimi K3.2 Flash, release 2026-12-22)를 게시하므로 행을 추가함. Go endpoint canonical_id는 moonshotai/kimi-k3.2-flash이지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "go:SubQ Savant 1.4": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/subq-savant-1.4",
+      "evidence": "https://opencode.ai/inference/go/v1/models",
+      "note": "2026-12-24 동기화: Go landing 한도 표(34개)와 Go models endpoint가 subq-savant-1.4를 유료 행으로 게시하고 무료 subq-savant-1.4-free 행은 사라졌으므로 유료 행으로 교체함. Go endpoint canonical_id는 subquadratic/subq-savant-1.4이지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
+    },
+    "go:SubQ Savant 1.5": {
+      "catalog_id": null,
+      "status": "unmapped",
+      "selection_id": "opencode-go/subq-savant-1.5",
+      "evidence": "https://opencode.ai/inference/go/v1/models",
+      "note": "2026-12-24 동기화: Go landing 한도 표(34개, New 배지)·Go docs privacy 표·Go models endpoint가 subq-savant-1.5(정식 이름 SubQ Savant 1.5, release 2026-12-22)를 게시하므로 행을 추가함. Go endpoint canonical_id는 subquadratic/subq-savant-1.5이지만 이 비교 데이터의 카탈로그 스냅샷(2026-11-18)에는 해당 항목이 없어 catalog_id 대응을 주장하지 않습니다. 원모델 참고 평가 대상 아님."
     }
   }
 }
