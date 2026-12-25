@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-26",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1713,7 +1713,7 @@
       }
     },
     {
-      "model": "Hy4 flash",
+      "model": "Hy4.1 flash",
       "model_id": "hy4-flash",
       "selection_id": "opencode-go/hy4-flash",
       "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
@@ -1736,7 +1736,7 @@
       "positioning": [
         "가성비 우선"
       ],
-      "notes": "2026-12-01 KST: Hy4 flash is no longer free on Go. The live Go models endpoint now serves hy4-flash (not hy4-flash-free) at 0.07 input / 0.281 output / 0.003 cached read per 1M tokens with monthly_usage 100 (Go) / 200 (Go Plus) / 105 (Go Teams), and the Go landing limits table publishes the same row at 60,700 (Go) / 121,000 (Go Plus) estimated requests per 5 hours with a $100 (Go) / $200 (Go Plus) monthly limit instead of Unlimited. The Go docs privacy table lists 'Hy4 flash' with no training and 0 days retention and no longer carries the limited-time free note. The Console free offering hy4-flash-free is a separate catalog entry and is unchanged; Go quota and Console terms are not merged. Native metadata: text and image input, context 1,048,576, output 65,536, reasoning effort none/high, open_weights true. Upstream routing, hosting region and cross-border transfer are not established. No independent Terminal-Bench 4.0 evaluation exists for this model (the AA model page returns 404), so the row is excluded from Coding/Value rather than scored low.",
+      "notes": "2026-12-01 KST: Hy4 flash is no longer free on Go. The live Go models endpoint now serves hy4-flash (not hy4-flash-free) at 0.07 input / 0.281 output / 0.003 cached read per 1M tokens with monthly_usage 100 (Go) / 200 (Go Plus) / 105 (Go Teams), and the Go landing limits table publishes the same row at 60,700 (Go) / 121,000 (Go Plus) estimated requests per 5 hours with a $100 (Go) / $200 (Go Plus) monthly limit instead of Unlimited. The Go docs privacy table lists 'Hy4 flash' with no training and 0 days retention and no longer carries the limited-time free note. The Console free offering hy4-flash-free is a separate catalog entry and is unchanged; Go quota and Console terms are not merged. Native metadata: text and image input, context 1,048,576, output 65,536, reasoning effort none/high, open_weights true. Upstream routing, hosting region and cross-border transfer are not established. No independent Terminal-Bench 4.0 evaluation exists for this model (the AA model page returns 404), so the row is excluded from Coding/Value rather than scored low. 2026-12-26 KST: the official display label is now \"Hy4.1 flash\" in the Go docs privacy table, the Go landing limits table and the live Go models endpoint, while the model id (hy4-flash), canonical id (tencent/hy4-flash), release and last-updated date (2026-11-30), token prices (0.07 input / 0.281 output / 0.003 cached read per 1M tokens), the $100 Go monthly limit, the 60,700 (Go) / 121,000 (Go Plus) estimated requests per 5 hours, context 1,048,576 and max output 65,536 are unchanged. The row label is aligned to the official name with no price, quota or privacy change; the model metadata does not show a new checkpoint, so the earlier unscored Coding/Value status stays as recorded.",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
@@ -1745,7 +1745,7 @@
       "capability_source": "https://opencode.ai/inference/go/v1/models",
       "price_tiers": [
         {
-          "label": "Hy4 flash",
+          "label": "Hy4.1 flash",
           "input_price": 0.07,
           "output_price": 0.281,
           "cached_input": 0.003,
@@ -1753,7 +1753,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-26",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
