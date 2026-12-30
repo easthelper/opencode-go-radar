@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-31",
   "workload": {
     "input_tokens": 1000000,
     "output_tokens": 200000
@@ -1225,7 +1225,7 @@
       "positioning": [
         "성능 우선"
       ],
-      "notes": "Added on 2026-11-05 KST after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table, the Go landing page (badged New) and the live Go models endpoint all listed hy4. Official: $0.834 input / $2.501 output / $0.042 cached read per 1M tokens, $60 monthly usage on Go, 2,710 / 6,770 / 13,500 estimated requests. Privacy table: training not used, retention 0 days. Live Go endpoint metadata reports tencent/hy4, release 2026-11-04, text plus image input, context 1,048,576, output 65,536, reasoning effort none/high, and open_weights false (unlike Hy4 preview). Upstream routing, hosting region and cross-border transfer are not established. Benchmark not published; no independent Terminal-Bench 4.0 result exists for this model, so it is excluded from Coding/Value rather than scored low.",
+      "notes": "Added on 2026-11-05 KST after the official Go model list, Go/Go Plus/Go Teams price tables, estimated-request tables, endpoint table, privacy table, the Go landing page (badged New) and the live Go models endpoint all listed hy4. Official: $0.834 input / $2.501 output / $0.042 cached read per 1M tokens, $60 monthly usage on Go, 2,710 / 6,770 / 13,500 estimated requests. Privacy table: training not used, retention 0 days. Live Go endpoint metadata reports tencent/hy4, release 2026-11-04, text plus image input, context 1,048,576, output 65,536, reasoning effort none/high, and open_weights false (unlike Hy4 preview). Upstream routing, hosting region and cross-border transfer are not established. Benchmark not published; no independent Terminal-Bench 4.0 result exists for this model, so it is excluded from Coding/Value rather than scored low.\n\n2026-12-31 KST: the Go monthly allowance drops from $60 to $15. The rendered Go landing limits table (34 models) now publishes 677 (Go) / 2,710 (Go Plus) estimated requests per 5 hours and $15 (Go) / $60 (Go Plus) monthly usage, and the live Go models endpoint returns monthly_usage 15 (Go) / 60 (Go Plus) / 20 (Go Teams), so the 2026-11-05 values ($60 / 2,710 requests, Go Plus $240 / 10,840) are superseded. No Limited time badge and no end date are published, so the lower figure is recorded as the published base rather than a promotion end. Token prices ($0.834 input / $2.501 output / $0.042 cached read per 1M), context 1,048,576, No Training and 0 days retention are unchanged; the row stays unscored for Coding/Value (no published benchmark).",
       "sources": [
         "https://opencode.ai/docs/go/",
         "https://opencode.ai/inference/go/v1/models"
@@ -1241,7 +1241,7 @@
         }
       ],
       "source": "https://opencode.ai/docs/go/",
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-31",
       "cached_write": null,
       "coding_evaluation": {
         "status": "unavailable",
@@ -1938,7 +1938,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Added 2026-12-21 KST from the live Go models endpoint: glm-5.3-fast (Go name \"GLM-5.3 Fast\", canonical zhipuai/glm-5.3, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $2.80 input / $8.80 output / $0.52 cached read per 1M tokens with no cached-write price, context 1,000,000, max output 131,072, text input, reasoning effort low/high/max, tool calling, structured output and implicit caching. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. The Console docs list a separate pay-as-you-go GLM 5.3 Fast row at the same token prices and label that fast endpoint temporary and limited-time with no end date; no Go promotion end date is published and no Console term is copied into this Go row. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.",
+      "notes": "Added 2026-12-21 KST from the live Go models endpoint: glm-5.3-fast (Go name \"GLM-5.3 Fast\", canonical zhipuai/glm-5.3, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $2.80 input / $8.80 output / $0.52 cached read per 1M tokens with no cached-write price, context 1,000,000, max output 131,072, text input, reasoning effort low/high/max, tool calling, structured output and implicit caching. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. The Console docs list a separate pay-as-you-go GLM 5.3 Fast row at the same token prices and label that fast endpoint temporary and limited-time with no end date; no Go promotion end date is published and no Console term is copied into this Go row. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.\n\n2026-12-31 KST: the live Go models endpoint (40 entries, 32 chat rows) no longer returns glm-5.3-fast, while the rendered Go landing limits table (34 models) still lists it at the same published figures ($20 Go / $80 Go Plus monthly usage and 105 / 418 estimated requests per 5 hours). The Go docs privacy table still does not list this row. Per the tracking rules the row stays in the active list because an official Go table still states it is offered, with the landing-table-versus-endpoint gap recorded; token prices and limits are unchanged.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/",
         "https://opencode.ai/inference/go/v1/models",
@@ -1946,7 +1946,7 @@
       ],
       "capability_source": "https://opencode.ai/inference/go/v1/models",
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-31",
       "price_tiers": [
         {
           "label": "GLM-5.3 Fast",
@@ -1986,7 +1986,7 @@
       "value_grade": "N/A",
       "privacy_risk": "Medium",
       "positioning": [],
-      "notes": "Added 2026-12-21 KST from the live Go models endpoint: kimi-k3.1-pro-fast (Go name \"Kimi K3.1 Pro Fast\", canonical moonshotai/kimi-k3.1-pro, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $4.00 input / $20.00 output / $0.40 cached read / $4.00 cached write per 1M tokens, context 1,048,576, max output 1,048,576, text/image/video input, always-on reasoning with effort low/high/max and default max, tool calling and strict tools. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. This row is separate from the paid Go Kimi K3.1 Pro row ($2.00 input / $10.00 output) and from the Console pay-as-you-go Kimi K3.1 Pro Fast row; no Console term is copied here. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.",
+      "notes": "Added 2026-12-21 KST from the live Go models endpoint: kimi-k3.1-pro-fast (Go name \"Kimi K3.1 Pro Fast\", canonical moonshotai/kimi-k3.1-pro, release 2026-12-20 in the Go endpoint while the live Console endpoint reports release 2026-12-19, open weights) is served at $4.00 input / $20.00 output / $0.40 cached read / $4.00 cached write per 1M tokens, context 1,048,576, max output 1,048,576, text/image/video input, always-on reasoning with effort low/high/max and default max, tool calling and strict tools. The endpoint returns go.monthly_usage 20 (Go) / 80 (Go Plus) / 25 (Go Teams), training=false, zdr=true, limited_regions=false, so the row records No Training, 0 days retention and the $20 Go monthly limit. The rendered Go landing limits table (31 models), the Go docs endpoint/price/privacy tables and the Go landing privacy tab do not list this row yet, so no official estimated requests per 5 hours are published and the request fields stay null (not derived); the documented-versus-served gap is recorded rather than resolved. This row is separate from the paid Go Kimi K3.1 Pro row ($2.00 input / $10.00 output) and from the Console pay-as-you-go Kimi K3.1 Pro Fast row; no Console term is copied here. No Artificial Analysis coding result for this fast checkpoint is verified, so it is excluded from Coding/Value rather than scored low. Upstream routing, hosting region and cross-border transfer are not established.\n\n2026-12-31 KST: the live Go models endpoint (40 entries, 32 chat rows) no longer returns kimi-k3.1-pro-fast, while the rendered Go landing limits table (34 models) still lists it at the same published figures ($20 Go / $80 Go Plus monthly usage and 117 / 468 estimated requests per 5 hours). The Go docs privacy table still does not list this row. Per the tracking rules the row stays in the active list because an official Go table still states it is offered, with the landing-table-versus-endpoint gap recorded; token prices and limits are unchanged.",
       "sources": [
         "https://opencode.ai/v2/docs/console/go/",
         "https://opencode.ai/inference/go/v1/models",
@@ -1994,7 +1994,7 @@
       ],
       "capability_source": "https://opencode.ai/inference/go/v1/models",
       "source": "https://opencode.ai/v2/docs/console/go/",
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-31",
       "price_tiers": [
         {
           "label": "Kimi K3.1 Pro Fast",
